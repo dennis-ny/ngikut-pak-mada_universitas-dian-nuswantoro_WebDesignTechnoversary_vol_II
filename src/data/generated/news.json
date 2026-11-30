@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:46:00Z",
+  "generatedAt": "2026-11-30T04:13:59Z",
   "windowDays": {
     "karhutla": 7,
     "pembalakan": 90,
@@ -8,10 +8,10 @@
     "satwa": 7
   },
   "counts": {
-    "Karhutla & Asap": 7,
+    "Karhutla & Asap": 6,
     "Pembalakan Liar": 2,
     "Banjir & Longsor": 12,
-    "Satwa Terdampak": 3
+    "Satwa Terdampak": 4
   },
   "items": [
     {
@@ -103,6 +103,21 @@
       "summary": "Duit karbon mengalir di Kalimantan Timur, tetapi tak mampu melindungi hutan provinsi itu. Deforestasi dan degradasi hutan terus terjadi di tengah guyuran uang Forest Carbon Partnership Facility–Carbon Fund (FCPF-CF). Data Yayasan Auriga Nusantara menunjukkan, sepanjang 10 tahun terakhir…",
       "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2026/10/22223136/Foto-13-768x512.jpeg",
       "url": "https://mongabay.co.id/2026/10/28/dana-karbon-tak-hentikan-deforestasi-kalimantan-timur/"
+    },
+    {
+      "id": "n-87c5eb2f0b",
+      "title": "Peluru yang Menandai Punahnya Badak Jawa di Belantara Vietnam",
+      "topic": "satwa",
+      "category": "Satwa Terdampak",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 1,
+      "source": "Mongabay Indonesia",
+      "publishedAt": "2026-11-29T11:47:23Z",
+      "location": null,
+      "summary": "Badak jawa (Rhinoceros sondaicus) berstatus kritis dalam daftar IUCN. Spesies ini dulu menghuni hutan dataran rendah dan dataran banjir dari India timur laut dan Bangladesh, Myanmar, Thailand, hingga Laos, Kamboja, dan Vietnam. Kini seluruh populasi liar yang tersisa, sekitar 50 individu, hanya…",
+      "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2026/11/29114656/javan_rhino__rhinoceros_sondaicus_annamiticus_-768x512.jpg",
+      "url": "https://mongabay.co.id/2026/11/29/peluru-yang-menandai-punahnya-badak-jawa-di-belantara-vietnam/"
     },
     {
       "id": "n-98f604fff7",
@@ -255,6 +270,81 @@
       "url": "https://mongabay.co.id/2026/11/23/trenggiling-masuk-pemukiman-di-banjarbaru-korban-karhutla/"
     },
     {
+      "id": "n-833851c34c",
+      "title": "Banjir Terjang 11 Desa di Cilacap, Ribuan Warga Terdampak",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "CNN Indonesia",
+      "publishedAt": "2026-11-30T03:41:05Z",
+      "location": null,
+      "summary": "Banjir di Cilacap melanda 11 desa di enam kecamatan, mempengaruhi ribuan KK. Ketinggian air mencapai 1,5 meter.",
+      "image": "https://akcdn.detik.net.id/visual/2021/07/21/banjir-cilacap-1_169.jpeg?w=720&q=90",
+      "url": "https://www.cnnindonesia.com/nasional/20261130102550-20-1433110/banjir-terjang-11-desa-di-cilacap-ribuan-warga-terdampak"
+    },
+    {
+      "id": "n-2bb5d6ac97",
+      "title": "Pramono minta kolaborasi diperkuat untuk antisipasi banjir",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "Antara",
+      "publishedAt": "2026-11-30T03:35:35Z",
+      "location": "DKI Jakarta",
+      "summary": "Gubernur DKI Jakarta Pramono Anung Wibowo meminta agar sinergi antarpihak diperkuat untuk memantau dan mengantisipasi ...",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/30/IMG_2986.jpeg",
+      "url": "https://www.antaranews.com/berita/5887423/pramono-minta-kolaborasi-diperkuat-untuk-antisipasi-banjir"
+    },
+    {
+      "id": "n-c57dc77fd4",
+      "title": "Longsor Banjarnegara, 5 Korban Tertimbun Ditemukan Tewas",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "CNN Indonesia",
+      "publishedAt": "2026-11-29T09:46:26Z",
+      "location": "Jawa Tengah",
+      "summary": "Tim SAR menemukan tiga korban tanah longsor di Banjarnegara, Jawa Tengah. Pencarian dilanjutkan untuk dua korban yang masih hilang.",
+      "image": "https://akcdn.detik.net.id/visual/2026/01/24/ilustrasi-tanah-longsor-1769227133657_169.jpeg?w=720&q=90",
+      "url": "https://www.cnnindonesia.com/nasional/20261129150447-20-1432922/longsor-banjarnegara-5-korban-tertimbun-ditemukan-tewas"
+    },
+    {
+      "id": "n-8d7336da89",
+      "title": "Banjir dan Longsor di Sukabumi, Tak Ada Korban Jiwa",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "CNN Indonesia",
+      "publishedAt": "2026-11-29T09:27:03Z",
+      "location": "Jawa Barat",
+      "summary": "Banjir dan longsor melanda Kabupaten Sukabumi, Jawa Barat, akibat hujan lebat. Kerusakan fasilitas umum terjadi, namun tidak ada korban jiwa.",
+      "image": "https://akcdn.detik.net.id/visual/2026/01/11/longsor-di-sukabumi-petugas-bantu-pengendara-yang-terjebak-1768124551268_169.jpeg?w=720&q=90",
+      "url": "https://www.cnnindonesia.com/nasional/20261129153605-20-1432929/banjir-dan-longsor-di-sukabumi-tak-ada-korban-jiwa"
+    },
+    {
+      "id": "n-997343898a",
+      "title": "Kementerian PU Kerahkan Alat Berat Tangani Banjir Bandang di Pasuruan",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "Detik",
+      "publishedAt": "2026-11-29T07:30:14Z",
+      "location": null,
+      "summary": "KemenPU tangani banjir bandang Pasuruan dengan pembersihan material penyumbat jembatan. Koordinasi untuk pemulihan infrastruktur dan keselamatan masyarakat.",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/29/kementerian-pu-kerahkan-alat-berat-tangani-banjir-bandang-di-pasuruan-1795936620864_169.jpeg?w=720&q=90",
+      "url": "https://news.detik.com/berita/d-8775204/kementerian-pu-kerahkan-alat-berat-tangani-banjir-bandang-di-pasuruan"
+    },
+    {
       "id": "n-84f20a6432",
       "title": "Humaniora Sepekan, Hari Guru Nasional hingga bencana banjir",
       "topic": "banjir",
@@ -270,81 +360,6 @@
       "url": "https://www.antaranews.com/berita/5885819/humaniora-sepekan-hari-guru-nasional-hingga-bencana-banjir"
     },
     {
-      "id": "n-cd17667352",
-      "title": "7 Warga Tertimbun Longsor di Banjarnegara, 1 Lansia Tewas",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "Detik",
-      "publishedAt": "2026-11-28T14:11:06Z",
-      "location": null,
-      "summary": "Tujuh warga tertimbun longsor di Banjarnegara, satu lansia ditemukan tewas. Pencarian enam korban lainnya terhenti akibat cuaca buruk.",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2018/11/30/c668919c-a1e7-4f89-a06c-d9627861d5a3_169.jpeg?w=720&q=90",
-      "url": "https://news.detik.com/berita/d-8774585/7-warga-tertimbun-longsor-di-banjarnegara-1-lansia-tewas"
-    },
-    {
-      "id": "n-4e0668491c",
-      "title": "Rob dan Penurunan Tanah Hantui Pesisir Pekalongan",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "Mongabay Indonesia",
-      "publishedAt": "2026-11-28T07:06:04Z",
-      "location": "Jawa Tengah",
-      "summary": "Mata Winasari, menatap nanar pesisir utara Kota Pekalongan, Jawa Tengah (Jateng). Puluhan hektar tambak udang vaname dan bandeng milik orang tuanya tenggelam tergerus banjir rob dan abrasi. Kerugian mencapai Rp1 miliar lebih. “Paling tinggi banjir rob terjadi pada 2019 sampai 2021,” katanya. Tak…",
-      "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2026/11/27050832/12.-Sungai-Bremi-2-768x512.jpg",
-      "url": "https://mongabay.co.id/2026/11/28/rob-dan-penurunan-tanah-hantui-pesisir-pekalongan/"
-    },
-    {
-      "id": "n-725dbc2f21",
-      "title": "Empat orang selamat dalam evakuasi longsor di Banjarnegara",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "Antara",
-      "publishedAt": "2026-11-28T04:43:49Z",
-      "location": "Jawa Tengah",
-      "summary": "ANTARA - Badan Penanggulangan Bencana Daerah (BPBD) dan relawan Kabupaten Banjarnegara, Jawa Tengah, Sabtu dini hari ...",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/AYM_EMPAT-ORANG-SELAMAT-DALAM-EVAKUASI-LONGSOR-DI-BANJARNEGARA.jpg",
-      "url": "https://www.antaranews.com/video/5884551/empat-orang-selamat-dalam-evakuasi-longsor-di-banjarnegara"
-    },
-    {
-      "id": "n-13c391a6b8",
-      "title": "PU kerahkan peralatan dan personel tangani banjir di Kabupaten Bandung",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "Antara",
-      "publishedAt": "2026-11-28T03:18:37Z",
-      "location": null,
-      "summary": "Kementerian Pekerjaan Umum (PU) mengerahkan peralatan dan personel untuk menangani banjir yang melanda Kabupaten ...",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/28/682666.jpg",
-      "url": "https://www.antaranews.com/berita/5884443/pu-kerahkan-peralatan-dan-personel-tangani-banjir-di-kabupaten-bandung"
-    },
-    {
-      "id": "n-bad26ad3eb",
-      "title": "Longsor terjang JLS Trenggalek Sabtu, akses ke wisata pantai terganggu",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "Antara",
-      "publishedAt": "2026-11-28T02:48:43Z",
-      "location": null,
-      "summary": "Bencana tanah longsor terjadi di tiga titik Jalan Raya Lintas Selatan (Pansela) Lot-6, Desa Tasikmadu, Kecamatan ...",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/28/898221.jpg",
-      "url": "https://www.antaranews.com/berita/5884407/longsor-terjang-jls-trenggalek-sabtu-akses-ke-wisata-pantai-terganggu"
-    },
-    {
       "id": "n-c68ce72b6d",
       "title": "Komnas HAM dorong pemulihan kesehatan korban asap karhutla",
       "topic": "karhutla",
@@ -358,21 +373,6 @@
       "summary": "Komisi Nasional Hak Asasi Manusia (Komnas HAM) mendorong pemerintah memperkuat layanan kesehatan dan pemulihan bagi ...",
       "image": "https://img.antaranews.com/cache/800x533/2026/10/13/1001360907.jpg",
       "url": "https://www.antaranews.com/berita/5876683/komnas-ham-dorong-pemulihan-kesehatan-korban-asap-karhutla"
-    },
-    {
-      "id": "n-2ea3c807de",
-      "title": "Titik Panas Karhutla di Sumsel Naik Lagi, Wilayah OKI Paling Tinggi",
-      "topic": "karhutla",
-      "category": "Karhutla & Asap",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "CNN Indonesia",
-      "publishedAt": "2026-11-22T12:55:18Z",
-      "location": "Sumatera Selatan",
-      "summary": "Hotspot di Sumatera Selatan meningkat menjadi 41 titik, dengan Ogan Komering Ilir sebagai wilayah tertinggi.",
-      "image": "https://akcdn.detik.net.id/visual/2026/10/08/langit-menguning-karhutla-menggila-di-banyuasin-sumsel-1791430205595_169.jpeg?w=720&q=90",
-      "url": "https://www.cnnindonesia.com/nasional/20261122191418-20-1430153/titik-panas-karhutla-di-sumsel-naik-lagi-wilayah-oki-paling-tinggi"
     }
   ]
 }
