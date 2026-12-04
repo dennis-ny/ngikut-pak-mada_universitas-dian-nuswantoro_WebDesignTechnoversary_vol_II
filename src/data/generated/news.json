@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T22:07:18Z",
+  "generatedAt": "2026-12-04T11:33:28Z",
   "windowDays": {
     "karhutla": 30,
     "pembalakan": 90,
@@ -11,7 +11,7 @@
     "Karhutla & Asap": 12,
     "Pembalakan Liar": 2,
     "Banjir & Longsor": 12,
-    "Satwa Terdampak": 3
+    "Satwa Terdampak": 4
   },
   "items": [
     {
@@ -300,6 +300,51 @@
       "url": "https://mongabay.co.id/2026/11/16/masyarakat-sipil-lintas-negara-desak-antisipasi-bencana-asap/"
     },
     {
+      "id": "n-79382f25ee",
+      "title": "Peta Bahaya Banjir Perkuat Perencanaan & Pemulihan Pascabencana Sumbar",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "Detik",
+      "publishedAt": "2026-12-04T11:01:25Z",
+      "location": "Sumatera Barat",
+      "summary": "Pemerintah Sumatera Barat terima Peta Bahaya Banjir dari BIG untuk perencanaan pemulihan pascabencana. Peta ini bantu identifikasi ancaman dan tata ruang.",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/04/kemendagri-1796382068462_169.jpeg?w=720&q=90",
+      "url": "https://news.detik.com/berita/d-8783548/peta-bahaya-banjir-perkuat-perencanaan-pemulihan-pascabencana-sumbar"
+    },
+    {
+      "id": "n-9c046a8e00",
+      "title": "Ratusan rumah terendam banjir di Jambi",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "Antara",
+      "publishedAt": "2026-12-04T08:01:12Z",
+      "location": "Jambi",
+      "summary": "Foto udara sejumlah rumah terendam banjir di perbatasan Kota Jambi dengan Kabupaten Muaro Jambi, Jambi, Jumat ...",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/04/Ratusan-rumah-terendam-banjir-di-Jambi-041226-ws-1.jpg",
+      "url": "https://www.antaranews.com/foto/5898555/ratusan-rumah-terendam-banjir-di-jambi"
+    },
+    {
+      "id": "n-fa25f47c46",
+      "title": "Dampak El Niño Pada Primata Bisa Bertahan Puluhan Tahun",
+      "topic": "satwa",
+      "category": "Satwa Terdampak",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "Mongabay Indonesia",
+      "publishedAt": "2026-12-04T03:25:48Z",
+      "location": null,
+      "summary": "Di tengah upaya penyelamatan orangutan terancam punah dan satwa liar lainnya dari kebakaran yang dipicu El Niño di Indonesia, sebuah kajian terbaru yang diterbitkan dalam jurnal Oryx menyoroti kekhawatiran terhadap dampak jangka pendek maupun panjang peristiwa iklim tersebut bagi primata di Asia…",
+      "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2026/12/04031623/Image_1_Gibbon_Tanjung-Puting-2012_E-J-Barrow-1800x1012-1-768x512.jpg",
+      "url": "https://mongabay.co.id/2026/12/04/dampak-el-nino-pada-primata-bisa-bertahan-puluhan-tahun/"
+    },
+    {
       "id": "n-ab16eca6ce",
       "title": "Banjir Terjadi di Sejumlah Wilayah Sumut, Ribuan Rumah Terdampak",
       "topic": "banjir",
@@ -418,36 +463,6 @@
       "summary": "Lima rumah di Kampung Rende, KBB terancam longsor setelah hujan deras. BPBD imbau warga waspada terhadap potensi longsor susulan.",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/01/rumah-warga-menggantung-di-bibir-tebing-terancam-longsor-susulan-1796122569696_169.jpeg?w=720&q=90",
       "url": "https://news.detik.com/berita/d-8778615/5-rumah-warga-kbb-menggantung-di-bibir-tebing-terancam-longsor-susulan"
-    },
-    {
-      "id": "n-68ad8b931b",
-      "title": "BNPB: 142 kabupaten/kota berpotensi dilanda tanah longsor pada Desember 2026",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "Antara",
-      "publishedAt": "2026-12-01T10:51:40Z",
-      "location": null,
-      "summary": "Badan Nasional Penanggulangan Bencana (BNPB) mengingatkan potensi terjadinya gerakan tanah atau tanah longsor serta ...",
-      "image": "https://img.antaranews.com/cache/800x533/2026/07/18/longsor-topan-Yagi.jpg",
-      "url": "https://www.antaranews.com/berita/5891131/bnpb-142-kabupaten-kota-berpotensi-dilanda-tanah-longsor-pada-desember-2026"
-    },
-    {
-      "id": "n-c6bd6f970b",
-      "title": "FOTO: Hujan Deras Picu Longsor Putuskan Akses Jalan Dua Desa di Tasik",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "CNN Indonesia",
-      "publishedAt": "2026-12-01T10:35:19Z",
-      "location": "Jawa Barat",
-      "summary": "Hujan deras memicu longsor yang memutus jalan penghubung Desa Mekarwangi dan Desa Nusawangi, Kabupaten Tasikmalaya, Jawa Barat.",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/01/longsor-putuskan-jalan-di-kabupaten-tasikmalaya-1796116513130_169.jpeg?w=720&q=90",
-      "url": "https://www.cnnindonesia.com/nasional/20261201171138-22-1433766/foto-hujan-deras-picu-longsor-putuskan-akses-jalan-dua-desa-di-tasik"
     }
   ]
 }
