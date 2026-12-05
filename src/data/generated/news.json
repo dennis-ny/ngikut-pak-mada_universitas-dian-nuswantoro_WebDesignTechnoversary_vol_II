@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T11:33:28Z",
+  "generatedAt": "2026-12-05T04:22:39Z",
   "windowDays": {
     "karhutla": 30,
     "pembalakan": 90,
@@ -11,7 +11,7 @@
     "Karhutla & Asap": 12,
     "Pembalakan Liar": 2,
     "Banjir & Longsor": 12,
-    "Satwa Terdampak": 4
+    "Satwa Terdampak": 3
   },
   "items": [
     {
@@ -135,6 +135,21 @@
       "url": "https://mongabay.co.id/2026/10/28/dana-karbon-tak-hentikan-deforestasi-kalimantan-timur/"
     },
     {
+      "id": "n-596f123ec4",
+      "title": "Belasan Orang Tewas akibat Longsor Tambang Emas Ilegal di Pongkor, Pembiaran Sejak Lama?",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 1,
+      "source": "Mongabay Indonesia",
+      "publishedAt": "2026-12-04T22:50:20Z",
+      "location": "Jawa Barat",
+      "summary": "Hujan deras melanda kawasan Gunung Butak, Desa Bantar Karet, Kecamatan Nanggung, Kabupaten Bogor, Jawa Barat, 23 November lalu. Akibatnya, Sungai Ciseureuh pun meluap dan merendam area tambang emas ilegal di kawasan Gunung Pongkor yang menyebabkan 26 penambang terjebak di dalamnya. Tim SAR…",
+      "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2026/12/04224225/251472-768x512.jpg",
+      "url": "https://mongabay.co.id/2026/12/04/belasan-orang-tewas-akibat-longsor-tambang-emas-ilegal-di-pongkor-pembiaran-sejak-lama/"
+    },
+    {
       "id": "n-f774a87623",
       "title": "Satgas PRR Percepat Normalisasi Sungai, Kurangi Risiko Banjir di Sumatera",
       "topic": "banjir",
@@ -178,36 +193,6 @@
       "summary": "Badak jawa (Rhinoceros sondaicus) berstatus kritis dalam daftar IUCN. Spesies ini dulu menghuni hutan dataran rendah dan dataran banjir dari India timur laut dan Bangladesh, Myanmar, Thailand, hingga Laos, Kamboja, dan Vietnam. Kini seluruh populasi liar yang tersisa, sekitar 50 individu, hanya…",
       "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2026/11/29114656/javan_rhino__rhinoceros_sondaicus_annamiticus_-768x512.jpg",
       "url": "https://mongabay.co.id/2026/11/29/peluru-yang-menandai-punahnya-badak-jawa-di-belantara-vietnam/"
-    },
-    {
-      "id": "n-98f604fff7",
-      "title": "Komite Mitigasi Gajah TNWK minta kontraktor perbaiki tanggul longsor",
-      "topic": "satwa",
-      "category": "Satwa Terdampak",
-      "topicSecondary": "banjir",
-      "secondaryCategory": "Banjir & Longsor",
-      "ecoLink": 1,
-      "source": "Antara",
-      "publishedAt": "2026-11-28T03:28:17Z",
-      "location": null,
-      "summary": "Komite Gabungan Mitigasi dan Penanganan Interaksi Negatif Gajah Sumatra di Taman Nasional Way Kambas (TNWK) meminta ...",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/28/IMG_4288.jpeg",
-      "url": "https://www.antaranews.com/berita/5884459/komite-mitigasi-gajah-tnwk-minta-kontraktor-perbaiki-tanggul-longsor"
-    },
-    {
-      "id": "n-be4a5dfc4e",
-      "title": "Karhutla Reda, Banjir Bandang dan Tanah Longsor Datang",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": "karhutla",
-      "secondaryCategory": "Karhutla & Asap",
-      "ecoLink": 1,
-      "source": "Mongabay Indonesia",
-      "publishedAt": "2026-11-27T11:58:19Z",
-      "location": null,
-      "summary": "Bencana bertubi-tubi menerpa di berbagai wilayah Indonesia. Ibarat habis gelap, terbitlah kelam. Setelah kebakaran hutan dan lahan (karhutla) di Indonesia mulai mereda, hujan turun, berganti banjir dan longsor melanda. “Sejalan dengan pola musim hujan. Statistik di November, lima tahun terakhir…",
-      "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2025/12/13031022/Banjir-Sumbar-Jaka-768x512.jpg",
-      "url": "https://mongabay.co.id/2026/11/27/karhutla-reda-banjir-bandang-dan-tanah-longsor-datang/"
     },
     {
       "id": "n-d7cfcc976f",
@@ -300,6 +285,21 @@
       "url": "https://mongabay.co.id/2026/11/16/masyarakat-sipil-lintas-negara-desak-antisipasi-bencana-asap/"
     },
     {
+      "id": "n-c7a83e3974",
+      "title": "Tiga kelurahan di Mampang jadi prioritas antisipasi banjir dan longsor",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "Antara",
+      "publishedAt": "2026-12-04T14:12:42Z",
+      "location": "DKI Jakarta",
+      "summary": "Pemerintah Kota Administrasi Jakarta Selatan memprioritaskan kesiapsiagaan menghadapi banjir dan longsor di tiga ...",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/04/1001192361.jpg",
+      "url": "https://www.antaranews.com/berita/5899711/tiga-kelurahan-di-mampang-jadi-prioritas-antisipasi-banjir-dan-longsor"
+    },
+    {
       "id": "n-79382f25ee",
       "title": "Peta Bahaya Banjir Perkuat Perencanaan & Pemulihan Pascabencana Sumbar",
       "topic": "banjir",
@@ -388,21 +388,6 @@
       "summary": "Gubernur DKI Jakarta, Pramono Anung Wibowo mendorong Pramuka DKI Jakarta aktif dalam gerakan Jaga Jakarta, ...",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/02/WhatsApp-Image-2026-12-02-at-21.08.33.jpeg",
       "url": "https://www.antaranews.com/berita/5894799/pramono-dorong-pramuka-aktif-jaga-jakarta-dan-bantu-hadapi-banjir"
-    },
-    {
-      "id": "n-bed1d0f152",
-      "title": "Pemkot Jakbar terus lakukan pengerukan kali cegah banjir",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "Antara",
-      "publishedAt": "2026-12-02T14:17:00Z",
-      "location": "DKI Jakarta",
-      "summary": "Pemerintah Kota Jakarta Barat terus melakukan pengerukan sedimen lumpur di Kali Angke, Kali Pesanggrahan, Kali ...",
-      "image": "https://img.antaranews.com/cache/800x533/2026/09/18/IMG_20260918_234315.v1.jpg",
-      "url": "https://www.antaranews.com/berita/5894787/pemkot-jakbar-terus-lakukan-pengerukan-kali-cegah-banjir"
     },
     {
       "id": "n-6226c96058",
