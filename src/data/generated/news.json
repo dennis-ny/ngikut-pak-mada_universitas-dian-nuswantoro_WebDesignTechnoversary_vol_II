@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T04:22:39Z",
+  "generatedAt": "2026-12-06T03:56:13Z",
   "windowDays": {
     "karhutla": 30,
     "pembalakan": 90,
@@ -43,21 +43,6 @@
       "summary": "Hutan alam di Indonesia makin terpuruk. Laporan Forest Watch Indonesia (FWI), hingga 2025, luas hutan alam Indonesia kini tersisa 88,43 juta hektar atau sekitar 47% dari total daratan. Ia menyusut 1,06 juta hektar dibanding tahun 2024. Kalimantan dan Sumatera merupakan region dengan hutan alam…",
       "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2024/04/22003704/Gambar-udara-yang-menunjukkan-deforestasi-hutan-alam-yang-signifikan-di-dalam-konsesi-kayu-pulp-PT-Mayawana-Persada-Agustus-2023-Sumber-Greenpeace-Indonesia-768x453.png",
       "url": "https://mongabay.co.id/2026/09/17/mengapa-deforestasi-indonesia-terus-menggila/"
-    },
-    {
-      "id": "n-55f27483d8",
-      "title": "FOTO: Banjir Luapan Sungai Krueng Meureubo Rendam Aceh Barat",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 2,
-      "source": "CNN Indonesia",
-      "publishedAt": "2026-11-28T05:00:52Z",
-      "location": "Aceh",
-      "summary": "Banjir melanda wilayah Aceh Barat imbas tingginya intensitas hujan dan meluapnya daerah aliran sungai (DAS) Krueng Meureubo pada Jumat (27/11).",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/28/banjir-luapan-aliran-sungai-di-aceh-barat-1795836765986_169.jpeg?w=720&q=90",
-      "url": "https://www.cnnindonesia.com/nasional/20261128103301-22-1432611/foto-banjir-luapan-sungai-krueng-meureubo-rendam-aceh-barat"
     },
     {
       "id": "n-1a2b8bb46b",
@@ -283,6 +268,21 @@
       "summary": "Selama hampir tiga bulan, sejak 4 Agustus hingga 31 Oktober 2026, jutaan orang di Asia Tenggara harus menghirup udara yang tercemar asap kebakaran hutan dan lahan (karhutla) dari Indonesia. Jerebu menyelimuti Indonesia, Singapura, dan Malaysia. Asap bahkan menyeberangi perbatasan hingga Port…",
       "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2026/11/16223018/Beberapa-orang-melintasi-jalanan-yang-tertutup-kabut-asap-tebal-di-Kabupaten-Banyuasin-Sumatera-Selatan-768x512.webp",
       "url": "https://mongabay.co.id/2026/11/16/masyarakat-sipil-lintas-negara-desak-antisipasi-bencana-asap/"
+    },
+    {
+      "id": "n-9e65232e33",
+      "title": "Jembatan Penghubung Bengkulu-Sumsel Diperbaiki Usai Diterjang Banjir",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "CNN Indonesia",
+      "publishedAt": "2026-12-05T13:20:48Z",
+      "location": "Bengkulu & Sumatera Selatan",
+      "summary": "Pemerintah Provinsi Bengkulu segera menangani jembatan di Kabupaten Kepahiang yang menghubungkan daerah tersebut dengan Provinsi Sumatera Selatan.",
+      "image": "https://akcdn.detik.net.id/visual/2024/03/12/ilustrasi-buh-diri-dari-jembatan_169.jpeg?w=720&q=90",
+      "url": "https://www.cnnindonesia.com/nasional/20261205195114-20-1435407/jembatan-penghubung-bengkulu-sumsel-diperbaiki-usai-diterjang-banjir"
     },
     {
       "id": "n-c7a83e3974",
