@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T03:56:13Z",
+  "generatedAt": "2026-12-07T04:17:37Z",
   "windowDays": {
     "karhutla": 30,
     "pembalakan": 90,
     "banjir": 7,
-    "satwa": 7
+    "satwa": 30
   },
   "counts": {
     "Karhutla & Asap": 12,
     "Pembalakan Liar": 2,
     "Banjir & Longsor": 12,
-    "Satwa Terdampak": 3
+    "Satwa Terdampak": 12
   },
   "items": [
     {
@@ -28,6 +28,36 @@
       "summary": "Tim gabungan menebang sekitar 11.180 tanaman sawit seluas 99 hektar di kawasan Suaka Margasatwa Lamandau, Kabupaten Sukamara, Kalimantan Tengah, 8 November lalu. Penebangan tanaman sawit itu tindak lanjut penanganan perkara kebakaran hutan di SM Lamandau. Dalam kasus kebakaran hutan dan lahan…",
       "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2026/11/14232433/sawit-kresmes-3-768x512.jpg",
       "url": "https://mongabay.co.id/2026/11/14/tim-gabungan-tebang-sawit-di-suaka-margasatwa-lamandau/"
+    },
+    {
+      "id": "n-8d2124d152",
+      "title": "Saat Habitat Gajah Sumatera Terbakar, Apa Ada Indikasi Perburuan Satwa Liar?",
+      "topic": "satwa",
+      "category": "Satwa Terdampak",
+      "topicSecondary": "karhutla",
+      "secondaryCategory": "Karhutla & Asap",
+      "ecoLink": 3,
+      "source": "Mongabay Indonesia",
+      "publishedAt": "2026-11-24T00:30:39Z",
+      "location": "Lampung",
+      "summary": "Ada dugaan kebakaran hutan dan lahan di Taman Nasional Way Kambas (TNWK), Lampung, akibat praktik perburuan satwa liar. Mongabay mewawancarai tiga mantan pemburu yang meyakini bahwa praktik pembakaran ini menjadi strategi untuk mendapat hewan buruan. Saat rumput muda mulai tumbuh pasca kebakaran…",
+      "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2026/11/15202917/medium_IMG_20260823_WA_0000_9b8aaa4fb8-750x512.jpg",
+      "url": "https://mongabay.co.id/short-article/2026/11/saat-habitat-gajah-sumatera-terbakar-apa-ada-indikasi-perburuan-satwa-liar/"
+    },
+    {
+      "id": "n-dd822de543",
+      "title": "Orang Utan Kurus Diduga gegara Karhutla Kalteng Kini Dilepas Lagi ke Hutan",
+      "topic": "satwa",
+      "category": "Satwa Terdampak",
+      "topicSecondary": "karhutla",
+      "secondaryCategory": "Karhutla & Asap",
+      "ecoLink": 3,
+      "source": "Detik",
+      "publishedAt": "2026-11-20T03:23:42Z",
+      "location": "Kalimantan Tengah",
+      "summary": "Orangutan Harie kembali ke habitat alaminya di Suaka Margasatwa Lamandau setelah dinyatakan sehat. Pelepasliaran dilakukan untuk menjaga insting liarnya.",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/18/orang-utan-harie-saat-dievakuasi-1794966589331_169.jpeg?w=720&q=90",
+      "url": "https://news.detik.com/berita/d-8761345/orang-utan-kurus-diduga-gegara-karhutla-kalteng-kini-dilepas-lagi-ke-hutan"
     },
     {
       "id": "n-b2bdf0b4c9",
@@ -105,6 +135,51 @@
       "url": "https://mongabay.co.id/2026/11/20/menagih-keseriusan-pemerintah-tindak-karhutla-di-konsesi-perusahaan-1/"
     },
     {
+      "id": "n-436806cb14",
+      "title": "Menteri LH Minta Perairan Ujung Kulon Dikeluarkan dari Wilayah Tambang",
+      "topic": "satwa",
+      "category": "Satwa Terdampak",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 2,
+      "source": "CNN Indonesia",
+      "publishedAt": "2026-11-19T07:43:02Z",
+      "location": null,
+      "summary": "Menteri LH Jumhur Hidayat meminta wilayah perairan Taman Nasional Ujung Kulon dikeluarkan dari Wilayah Usaha Pertambangan untuk melindungi Badak Jawa.",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/19/menteri-lh-jumhur-hidayat-minta-perairan-taman-nasional-ujung-kulon-dikeluarkan-dari-wilayah-usaha-tambang-1795073920353_169.jpeg?w=720&q=90",
+      "url": "https://www.cnnindonesia.com/nasional/20261119141417-32-1429016/menteri-lh-minta-perairan-ujung-kulon-dikeluarkan-dari-wilayah-tambang"
+    },
+    {
+      "id": "n-ad81add9db",
+      "title": "Kebakaran Taman Nasional Way Kambas Ulah Pemburu Satwa Liar?",
+      "topic": "satwa",
+      "category": "Satwa Terdampak",
+      "topicSecondary": "karhutla",
+      "secondaryCategory": "Karhutla & Asap",
+      "ecoLink": 2,
+      "source": "Mongabay Indonesia",
+      "publishedAt": "2026-11-19T04:05:22Z",
+      "location": "Lampung",
+      "summary": "Kebakaran hutan dan lahan (karhutla) membara di hampir seluruh wilayah Indonesia, termasuk di Taman Nasional Way Kambas (TNWK), Lampung. Karhutla di Way Kambas ada dugaan ulah pemburu liar. Parjo, bukan nama sebenarnya, mantan pemburu yakin betul kejadian di kawasan konservasi dataran rendah di…",
+      "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2026/11/15202917/medium_IMG_20260823_WA_0000_9b8aaa4fb8-750x512.jpg",
+      "url": "https://mongabay.co.id/2026/11/19/kebakaran-taman-nasional-way-kambas-ulah-pemburu-satwa-liar/"
+    },
+    {
+      "id": "n-eea70c6776",
+      "title": "Mengapa Perburuan Harimau Sumatera Sulit Dihentikan?",
+      "topic": "satwa",
+      "category": "Satwa Terdampak",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 2,
+      "source": "Mongabay Indonesia",
+      "publishedAt": "2026-11-18T10:00:48Z",
+      "location": null,
+      "summary": "Perburuan liar masih menjadi ancaman serius bagi harimau sumatera (Panthera tigris sumatrae) di Taman Nasional Gunung Leuser. Meski patroli hutan dan pemberantasan perdagangan satwa terus dilakukan, aktivitas perburuan belum menunjukkan penurunan yang berarti. Temuan tersebut diungkap dalam…",
+      "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2024/03/22003924/Harimau-sumatera-768x512.jpeg",
+      "url": "https://mongabay.co.id/short-article/2026/11/mengapa-perburuan-harimau-sumatera-sulit-dihentikan/"
+    },
+    {
       "id": "n-afe1512d6b",
       "title": "Dana Karbon Tak Hentikan Deforestasi Kalimantan Timur",
       "topic": "pembalakan",
@@ -180,6 +255,21 @@
       "url": "https://mongabay.co.id/2026/11/29/peluru-yang-menandai-punahnya-badak-jawa-di-belantara-vietnam/"
     },
     {
+      "id": "n-98f604fff7",
+      "title": "Komite Mitigasi Gajah TNWK minta kontraktor perbaiki tanggul longsor",
+      "topic": "satwa",
+      "category": "Satwa Terdampak",
+      "topicSecondary": "banjir",
+      "secondaryCategory": "Banjir & Longsor",
+      "ecoLink": 1,
+      "source": "Antara",
+      "publishedAt": "2026-11-28T03:28:17Z",
+      "location": null,
+      "summary": "Komite Gabungan Mitigasi dan Penanganan Interaksi Negatif Gajah Sumatra di Taman Nasional Way Kambas (TNWK) meminta ...",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/28/IMG_4288.jpeg",
+      "url": "https://www.antaranews.com/berita/5884459/komite-mitigasi-gajah-tnwk-minta-kontraktor-perbaiki-tanggul-longsor"
+    },
+    {
       "id": "n-d7cfcc976f",
       "title": "Akademisi Menilai Penanganan Karhutla 2026 Masih Buruk",
       "topic": "karhutla",
@@ -208,6 +298,21 @@
       "summary": "Sebanyak 72 orang utan dievakuasi dari Kalbar akibat kebakaran hutan. Tim BKSDA dan YIARI menyelamatkan Mama Raty dan anaknya, Raty, di Ketapang.",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/23/penyelamatan-rajiv-orang-utan-mengkhawatirkan-di-bekas-karhutla-ketapang-1795416954074_169.jpeg?w=720&q=90",
       "url": "https://news.detik.com/berita/d-8768949/imbas-karhutla-72-orang-utan-di-kalbar-dievakuasi-dan-3-kerangka-ditemukan"
+    },
+    {
+      "id": "n-1a1ff2826d",
+      "title": "Ada Tambang di Balik Wacana Badak Jawa Ujung Kulon ke Alas Purwo?",
+      "topic": "satwa",
+      "category": "Satwa Terdampak",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 1,
+      "source": "Mongabay Indonesia",
+      "publishedAt": "2026-11-24T23:43:46Z",
+      "location": null,
+      "summary": "Belum usai duka atas kematian badak Jawa, Musofa tak lama usai translokasi 7 November 2025, publik tersentak dengan wacana Hashim Djojohadikusumo, adik Presiden Prabowo Subianto sekalgus juga Utusan Khusus Presiden Bidang Iklim dan Energi. Dia mau memindahkan badak jawa (Rhinoceros sondaicus) dari…",
+      "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2020/09/22044508/Badak-Jawa-Sipers-768x512.jpg",
+      "url": "https://mongabay.co.id/2026/11/24/ada-tambang-di-balik-wacana-badak-jawa-ujung-kulon-ke-alas-purwo/"
     },
     {
       "id": "n-b2497454fc",
@@ -268,6 +373,36 @@
       "summary": "Selama hampir tiga bulan, sejak 4 Agustus hingga 31 Oktober 2026, jutaan orang di Asia Tenggara harus menghirup udara yang tercemar asap kebakaran hutan dan lahan (karhutla) dari Indonesia. Jerebu menyelimuti Indonesia, Singapura, dan Malaysia. Asap bahkan menyeberangi perbatasan hingga Port…",
       "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2026/11/16223018/Beberapa-orang-melintasi-jalanan-yang-tertutup-kabut-asap-tebal-di-Kabupaten-Banyuasin-Sumatera-Selatan-768x512.webp",
       "url": "https://mongabay.co.id/2026/11/16/masyarakat-sipil-lintas-negara-desak-antisipasi-bencana-asap/"
+    },
+    {
+      "id": "n-274769cdf4",
+      "title": "FOTO: Banjir dan Longsor Kembali Terjang Bener Meriah Aceh",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "CNN Indonesia",
+      "publishedAt": "2026-12-07T03:00:42Z",
+      "location": "Aceh",
+      "summary": "Banjir dan tanah longsor kembali menerjang Kabupaten Bener Meriah, Aceh.",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/06/banjir-bandang-di-kabupaten-bener-meriah-aceh-1796552820524_169.jpeg?w=720&q=90",
+      "url": "https://www.cnnindonesia.com/nasional/20261207094621-22-1435722/foto-banjir-dan-longsor-kembali-terjang-bener-meriah-aceh"
+    },
+    {
+      "id": "n-5c3f310bc5",
+      "title": "Bener Meriah Aceh Diterjang Banjir, Status Tanggap Darurat 14 Hari",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "CNN Indonesia",
+      "publishedAt": "2026-12-07T00:57:09Z",
+      "location": "Aceh",
+      "summary": "Pemerintah Kabupaten Bener Meriah menetapkan status tanggap darurat bencana banjir dan tanah longsor selama 14 hari untuk mempercepat penanganan.",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/06/banjir-bandang-di-kabupaten-bener-meriah-aceh-1796554401171_169.jpeg?w=720&q=90",
+      "url": "https://www.cnnindonesia.com/nasional/20261207074122-20-1435697/bener-meriah-aceh-diterjang-banjir-status-tanggap-darurat-14-hari"
     },
     {
       "id": "n-9e65232e33",
@@ -420,34 +555,34 @@
       "url": "https://www.cnnindonesia.com/nasional/20261202154901-20-1434182/banjir-kepung-riau-28169-warga-terdampak"
     },
     {
-      "id": "n-53eda18f40",
-      "title": "Pemkab prioritaskan pemulihan sungai atasi banjir di Pidie Jaya",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
+      "id": "n-515e780efa",
+      "title": "Lima Spesies Badak di Dunia, Mengapa Nasibnya Berbeda?",
+      "topic": "satwa",
+      "category": "Satwa Terdampak",
       "topicSecondary": null,
       "secondaryCategory": null,
       "ecoLink": 0,
-      "source": "Antara",
-      "publishedAt": "2026-12-01T11:09:13Z",
-      "location": "Aceh",
-      "summary": "ANTARA - ‎Pemerintah Kabupaten Pidie Jaya, Aceh, memprioritaskan pemulihan tujuh aliran sungai yang masih mengalami ...",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/AB_PEMKAB-PRIORITASKAN-PEMULIHAN-SUNGAI-ATASI-BANJIR-DI-PIDIE-JAYA.jpg",
-      "url": "https://www.antaranews.com/video/5891095/pemkab-prioritaskan-pemulihan-sungai-atasi-banjir-di-pidie-jaya"
+      "source": "Mongabay Indonesia",
+      "publishedAt": "2026-11-21T03:00:21Z",
+      "location": null,
+      "summary": "Perburuan liar masih menjadi ancaman serius bagi kelangsungan hidup badak di dunia. Meski berbagai upaya konservasi telah dilakukan, tiga dari lima spesies badak masih mengalami penurunan populasi. Laporan TRAFFIC dan International Union for Conservation of Nature (IUCN) pada tahun 2025…",
+      "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2021/02/22041450/Javan-Rhino-JRE_David-768x512.jpg",
+      "url": "https://mongabay.co.id/short-article/2026/11/lima-spesies-badak-di-dunia-mengapa-nasibnya-berbeda/"
     },
     {
-      "id": "n-ddebc9a6b7",
-      "title": "5 Rumah Warga KBB Menggantung di Bibir Tebing Terancam Longsor Susulan",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
+      "id": "n-be4828fc4a",
+      "title": "Dari Tanah Pasundan ke Ujung Kulon: Perjalanan Badak Jawa",
+      "topic": "satwa",
+      "category": "Satwa Terdampak",
       "topicSecondary": null,
       "secondaryCategory": null,
       "ecoLink": 0,
-      "source": "Detik",
-      "publishedAt": "2026-12-01T11:01:15Z",
+      "source": "Mongabay Indonesia",
+      "publishedAt": "2026-11-18T05:46:44Z",
       "location": null,
-      "summary": "Lima rumah di Kampung Rende, KBB terancam longsor setelah hujan deras. BPBD imbau warga waspada terhadap potensi longsor susulan.",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/01/rumah-warga-menggantung-di-bibir-tebing-terancam-longsor-susulan-1796122569696_169.jpeg?w=720&q=90",
-      "url": "https://news.detik.com/berita/d-8778615/5-rumah-warga-kbb-menggantung-di-bibir-tebing-terancam-longsor-susulan"
+      "summary": "Jauh sebelum seluruh populasinya terisolasi di semenanjung paling barat Pulau Jawa, Rhinoceros sondaicus pernah menjelajahi rimba dataran tinggi hingga pesisir Tanah Pasundan. Berbekal penelusuran arsip kolonial, catatan perburuan masa lampau, dan data ekologi terkini, perjalanan panjang salah…",
+      "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2017/09/22083414/Badak-jawa1-768x512.jpg",
+      "url": "https://mongabay.co.id/specials/2026/11/dari-tanah-pasundan-ke-ujung-kulon-perjalanan-badak-jawa/"
     }
   ]
 }
