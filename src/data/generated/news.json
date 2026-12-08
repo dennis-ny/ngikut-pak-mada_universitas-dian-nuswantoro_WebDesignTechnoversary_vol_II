@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T04:17:37Z",
+  "generatedAt": "2026-12-08T08:12:23Z",
   "windowDays": {
     "karhutla": 30,
     "pembalakan": 90,
@@ -9,7 +9,7 @@
   },
   "counts": {
     "Karhutla & Asap": 12,
-    "Pembalakan Liar": 2,
+    "Pembalakan Liar": 4,
     "Banjir & Longsor": 12,
     "Satwa Terdampak": 12
   },
@@ -73,6 +73,21 @@
       "summary": "Hutan alam di Indonesia makin terpuruk. Laporan Forest Watch Indonesia (FWI), hingga 2025, luas hutan alam Indonesia kini tersisa 88,43 juta hektar atau sekitar 47% dari total daratan. Ia menyusut 1,06 juta hektar dibanding tahun 2024. Kalimantan dan Sumatera merupakan region dengan hutan alam…",
       "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2024/04/22003704/Gambar-udara-yang-menunjukkan-deforestasi-hutan-alam-yang-signifikan-di-dalam-konsesi-kayu-pulp-PT-Mayawana-Persada-Agustus-2023-Sumber-Greenpeace-Indonesia-768x453.png",
       "url": "https://mongabay.co.id/2026/09/17/mengapa-deforestasi-indonesia-terus-menggila/"
+    },
+    {
+      "id": "n-55016dec2c",
+      "title": "Indonesia Diklaim Berhasil Tekan Deforestasi dan Degradasi Hutan",
+      "topic": "pembalakan",
+      "category": "Pembalakan Liar",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 2,
+      "source": "CNN Indonesia",
+      "publishedAt": "2026-12-07T19:30:30Z",
+      "location": null,
+      "summary": "Norwegia berikan kontribusi US$100 juta kepada Indonesia sebagai pengakuan atas keberhasilan menekan deforestasi.",
+      "image": "https://akcdn.detik.net.id/visual/2023/09/19/dampak-kerusakan-lingkungan-akibat-tambak-udang-di-karimunjawa-4_169.jpeg?w=720&q=90",
+      "url": "https://www.cnnindonesia.com/nasional/20261207224630-20-1436075/indonesia-diklaim-berhasil-tekan-deforestasi-dan-degradasi-hutan"
     },
     {
       "id": "n-1a2b8bb46b",
@@ -193,6 +208,36 @@
       "summary": "Duit karbon mengalir di Kalimantan Timur, tetapi tak mampu melindungi hutan provinsi itu. Deforestasi dan degradasi hutan terus terjadi di tengah guyuran uang Forest Carbon Partnership Facility–Carbon Fund (FCPF-CF). Data Yayasan Auriga Nusantara menunjukkan, sepanjang 10 tahun terakhir…",
       "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2026/10/22223136/Foto-13-768x512.jpeg",
       "url": "https://mongabay.co.id/2026/10/28/dana-karbon-tak-hentikan-deforestasi-kalimantan-timur/"
+    },
+    {
+      "id": "n-f8e9a8c229",
+      "title": "Kemenko Pangan ingatkan produk kopi harus bebas deforestasi Uni Eropa",
+      "topic": "pembalakan",
+      "category": "Pembalakan Liar",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 1,
+      "source": "Antara",
+      "publishedAt": "2026-12-08T07:09:47Z",
+      "location": null,
+      "summary": "Kementerian Koordinator Bidang Pangan mengingatkan persyaratan produk bebas deforestasi yang diberlakukan Uni Eropa ...",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/1001806755.jpg",
+      "url": "https://www.antaranews.com/berita/5906399/kemenko-pangan-ingatkan-produk-kopi-harus-bebas-deforestasi-uni-eropa"
+    },
+    {
+      "id": "n-d200d1a5a3",
+      "title": "Banjir Berulang di Tanah Tapanuli",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 1,
+      "source": "Mongabay Indonesia",
+      "publishedAt": "2026-12-07T09:30:15Z",
+      "location": "Sumatera Utara",
+      "summary": "Banjir bandang kembali terjadi di Tanah Tapanuli, Sumatera Utara (Sumut), Sabtu (28/11/26). Hujan deras yang mengguyur kawasan hulu memicu luapan Sungai Tukka dan Badiri. Tanggul yang belum selesai diperkuat jebol di beberapa titik sekaligus, membawa lumpur dan material masuk ke pemukiman warga.…",
+      "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2026/12/04180725/portal_HiIKszLSos56-768x512.jpeg",
+      "url": "https://mongabay.co.id/2026/12/07/banjir-berulang-di-tanah-tapanuli/"
     },
     {
       "id": "n-596f123ec4",
@@ -375,34 +420,49 @@
       "url": "https://mongabay.co.id/2026/11/16/masyarakat-sipil-lintas-negara-desak-antisipasi-bencana-asap/"
     },
     {
-      "id": "n-274769cdf4",
-      "title": "FOTO: Banjir dan Longsor Kembali Terjang Bener Meriah Aceh",
+      "id": "n-243d6c03cc",
+      "title": "TPA Burangkeng Bekasi Ditutup Imbas Sampah Longsor, Truk Antre Panjang",
       "topic": "banjir",
       "category": "Banjir & Longsor",
       "topicSecondary": null,
       "secondaryCategory": null,
       "ecoLink": 0,
-      "source": "CNN Indonesia",
-      "publishedAt": "2026-12-07T03:00:42Z",
-      "location": "Aceh",
-      "summary": "Banjir dan tanah longsor kembali menerjang Kabupaten Bener Meriah, Aceh.",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/06/banjir-bandang-di-kabupaten-bener-meriah-aceh-1796552820524_169.jpeg?w=720&q=90",
-      "url": "https://www.cnnindonesia.com/nasional/20261207094621-22-1435722/foto-banjir-dan-longsor-kembali-terjang-bener-meriah-aceh"
+      "source": "Detik",
+      "publishedAt": "2026-12-08T08:00:13Z",
+      "location": "Jawa Barat",
+      "summary": "Longsor pada tumpukan sampah terjadi di Tempat Pembuangan Akhir (TPA) Burangkeng, Kabupaten Bekasi, Jawa Barat. TPA Burangkeng ditutup hingga Rabu (9/12) besok.",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/longsor-pada-tumpukan-sampah-terjadi-di-tempat-pembuangan-akhir-tpa-burangkeng-kabupaten-bekasi-jawa-barat-tpa-burangkeng-ditu-1796716736266_169.png?w=720&q=90",
+      "url": "https://news.detik.com/berita/d-8788625/tpa-burangkeng-bekasi-ditutup-imbas-sampah-longsor-truk-antre-panjang"
     },
     {
-      "id": "n-5c3f310bc5",
-      "title": "Bener Meriah Aceh Diterjang Banjir, Status Tanggap Darurat 14 Hari",
+      "id": "n-de6c1b42eb",
+      "title": "BPBD: 20 desa di Bener Meriah, Aceh, terisolir akibat banjir bandang",
       "topic": "banjir",
       "category": "Banjir & Longsor",
       "topicSecondary": null,
       "secondaryCategory": null,
       "ecoLink": 0,
-      "source": "CNN Indonesia",
-      "publishedAt": "2026-12-07T00:57:09Z",
+      "source": "Antara",
+      "publishedAt": "2026-12-08T07:39:48Z",
       "location": "Aceh",
-      "summary": "Pemerintah Kabupaten Bener Meriah menetapkan status tanggap darurat bencana banjir dan tanah longsor selama 14 hari untuk mempercepat penanganan.",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/06/banjir-bandang-di-kabupaten-bener-meriah-aceh-1796554401171_169.jpeg?w=720&q=90",
-      "url": "https://www.cnnindonesia.com/nasional/20261207074122-20-1435697/bener-meriah-aceh-diterjang-banjir-status-tanggap-darurat-14-hari"
+      "summary": "Badan Penanggulangan Bencana Daerah (BPBD) Kabupaten Bener Meriah, Aceh melaporkan sebanyak 20 desa di sana terisolir ...",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/339295.jpg",
+      "url": "https://www.antaranews.com/berita/5906507/bpbd-20-desa-di-bener-meriah-aceh-terisolir-akibat-banjir-bandang"
+    },
+    {
+      "id": "n-ef7362db54",
+      "title": "20 Desa Terisolasi Dampak Banjir, Bener Meriah Tetapkan Status Tanggap Darurat",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "Detik",
+      "publishedAt": "2026-12-08T07:23:39Z",
+      "location": "Aceh",
+      "summary": "Sebanyak 20 desa di Bener Meriah, Aceh, terisolasi akibat bencana yang melanda dua hari lalu. Selain itu, 22 ruas jalan putus dan 28 ribu warga terdampak.",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/07/banjir-bandang-bener-meriah-dok-bpba-1796612218277_169.jpeg?w=720&q=90",
+      "url": "https://news.detik.com/berita/d-8788548/20-desa-terisolasi-dampak-banjir-bener-meriah-tetapkan-status-tanggap-darurat"
     },
     {
       "id": "n-9e65232e33",
@@ -523,36 +583,6 @@
       "summary": "Gubernur DKI Jakarta, Pramono Anung Wibowo mendorong Pramuka DKI Jakarta aktif dalam gerakan Jaga Jakarta, ...",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/02/WhatsApp-Image-2026-12-02-at-21.08.33.jpeg",
       "url": "https://www.antaranews.com/berita/5894799/pramono-dorong-pramuka-aktif-jaga-jakarta-dan-bantu-hadapi-banjir"
-    },
-    {
-      "id": "n-6226c96058",
-      "title": "Antisipasi Bencana, Andra Soni Petakan Daerah Rawan Longsor di Banten Selatan",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "Detik",
-      "publishedAt": "2026-12-02T11:26:32Z",
-      "location": "Banten",
-      "summary": "Gubernur Banten Andra Soni mengantisipasi musim hujan dengan pemetaan daerah rawan longsor dan penanganan banjir.",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/04/10/gubernur-banten-andra-soni-1775807404673_169.jpeg?w=720&q=90",
-      "url": "https://news.detik.com/berita/d-8780407/antisipasi-bencana-andra-soni-petakan-daerah-rawan-longsor-di-banten-selatan"
-    },
-    {
-      "id": "n-9a0e8bf165",
-      "title": "Banjir Kepung Riau, 28.169 Warga Terdampak",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "CNN Indonesia",
-      "publishedAt": "2026-12-02T08:56:04Z",
-      "location": "Riau",
-      "summary": "Sebanyak 28.169 jiwa di Riau terdampak banjir akibat hujan deras. Pemprov Riau menetapkan status siaga darurat hingga Januari 2026 untuk antisipasi bencana.",
-      "image": "https://akcdn.detik.net.id/visual/2016/02/09/0a85eac7-1872-4bd8-9372-da7fb38b5bfe_169.jpg?w=720&q=90",
-      "url": "https://www.cnnindonesia.com/nasional/20261202154901-20-1434182/banjir-kepung-riau-28169-warga-terdampak"
     },
     {
       "id": "n-515e780efa",
