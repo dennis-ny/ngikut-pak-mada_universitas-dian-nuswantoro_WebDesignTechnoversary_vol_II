@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T08:12:23Z",
+  "generatedAt": "2026-12-09T07:42:06Z",
   "windowDays": {
     "karhutla": 30,
     "pembalakan": 90,
@@ -255,21 +255,6 @@
       "url": "https://mongabay.co.id/2026/12/04/belasan-orang-tewas-akibat-longsor-tambang-emas-ilegal-di-pongkor-pembiaran-sejak-lama/"
     },
     {
-      "id": "n-f774a87623",
-      "title": "Satgas PRR Percepat Normalisasi Sungai, Kurangi Risiko Banjir di Sumatera",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 1,
-      "source": "Detik",
-      "publishedAt": "2026-12-01T10:59:35Z",
-      "location": "Sumatera Barat & Sumatera Utara",
-      "summary": "Satgas PRR Kementerian PU memperkuat normalisasi sungai di Aceh, Sumut, dan Sumbar untuk mitigasi banjir. Fokus pada penanganan hulu dan sedimentasi.",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/01/kemendagri-1796122751320.jpeg?w=720&q=90",
-      "url": "https://news.detik.com/berita/d-8778616/satgas-prr-percepat-normalisasi-sungai-kurangi-risiko-banjir-di-sumatera"
-    },
-    {
       "id": "n-84df53c454",
       "title": "Antisipasi Kebakaran Hutan dan Lahan, Dorong Pemerintah Perkuat Mitigasi",
       "topic": "karhutla",
@@ -420,6 +405,81 @@
       "url": "https://mongabay.co.id/2026/11/16/masyarakat-sipil-lintas-negara-desak-antisipasi-bencana-asap/"
     },
     {
+      "id": "n-3d661f72d3",
+      "title": "Banjir Rendam Empat Kecamatan di Palangka Raya",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "CNN Indonesia",
+      "publishedAt": "2026-12-09T06:55:25Z",
+      "location": "Kalimantan Tengah",
+      "summary": "Banjir berkepanjangan merendam empat kecamatan di Palangka Raya, Kalimantan Tengah pada Selasa (8/12).",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/09/banjir-rendam-empat-kecamatan-di-palangka-raya-warga-sulit-beraktivitas-1796788938346_169.jpeg?w=720&q=90",
+      "url": "https://www.cnnindonesia.com/nasional/20261209105515-24-1436646/banjir-rendam-empat-kecamatan-di-palangka-raya"
+    },
+    {
+      "id": "n-89543d4803",
+      "title": "Pemkot Jaksel perbanyak sumur resapan untuk kendalikan banjir",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "Antara",
+      "publishedAt": "2026-12-09T02:32:49Z",
+      "location": "DKI Jakarta",
+      "summary": "Pemerintah Kota (Pemkot) Administrasi Jakarta Selatan terus memperbanyak pembangunan sumur resapan sebagai salah satu ...",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/09/1001196332.jpg",
+      "url": "https://www.antaranews.com/berita/5908687/pemkot-jaksel-perbanyak-sumur-resapan-untuk-kendalikan-banjir"
+    },
+    {
+      "id": "n-6726d76f5d",
+      "title": "Longsor di Samosir, Jalan Penghubung Dua Dusun Terputus",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "CNN Indonesia",
+      "publishedAt": "2026-12-08T10:46:16Z",
+      "location": "Sumatera Utara",
+      "summary": "Hujan dengan intensitas tinggi yang mengguyur wilayah Kabupaten Samosir, Sumatera Utara, mengakibatkan longsor dan memutus akses jalan penghubung antar dusun.",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/01/longsor-putuskan-jalan-di-kabupaten-tasikmalaya-1796116513280_169.jpeg?w=720&q=90",
+      "url": "https://www.cnnindonesia.com/nasional/20261208174150-20-1436453/longsor-di-samosir-jalan-penghubung-dua-dusun-terputus"
+    },
+    {
+      "id": "n-62cdca2ac7",
+      "title": "Aceh Tengah Tetapkan Status Tanggap Darurat Bencana Sampai 21 Desember",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "CNN Indonesia",
+      "publishedAt": "2026-12-08T09:56:03Z",
+      "location": "Aceh",
+      "summary": "Pemerintah Kabupaten Aceh Tengah menetapkan status tanggap darurat bencana selama 14 hari menyusul bencana banjir bandang dan tanah longsor yang terjadi.",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/15/longsor-di-aceh-tengah-1794740665931_169.png?w=720&q=90",
+      "url": "https://www.cnnindonesia.com/nasional/20261208164532-20-1436405/aceh-tengah-tetapkan-status-tanggap-darurat-bencana-sampai-21-desember"
+    },
+    {
+      "id": "n-adc2d25fd2",
+      "title": "20 Desa Terisolasi Akibat Banjir Bandang dan Longsor Bener Meriah Aceh",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "CNN Indonesia",
+      "publishedAt": "2026-12-08T08:27:21Z",
+      "location": "Aceh",
+      "summary": "Sebanyak 20 desa di Kabupaten Bener Meriah, Aceh, terisolasi akibat banjir bandang dan tanah longsor yang menerjang sejak Sabtu, 5 Desember 2026.",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/06/banjir-bandang-di-kabupaten-bener-meriah-aceh-1796554401171_169.jpeg?w=720&q=90",
+      "url": "https://www.cnnindonesia.com/nasional/20261208151430-20-1436352/20-desa-terisolasi-akibat-banjir-bandang-longsor-bener-meriah-aceh"
+    },
+    {
       "id": "n-243d6c03cc",
       "title": "TPA Burangkeng Bekasi Ditutup Imbas Sampah Longsor, Truk Antre Panjang",
       "topic": "banjir",
@@ -433,36 +493,6 @@
       "summary": "Longsor pada tumpukan sampah terjadi di Tempat Pembuangan Akhir (TPA) Burangkeng, Kabupaten Bekasi, Jawa Barat. TPA Burangkeng ditutup hingga Rabu (9/12) besok.",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/longsor-pada-tumpukan-sampah-terjadi-di-tempat-pembuangan-akhir-tpa-burangkeng-kabupaten-bekasi-jawa-barat-tpa-burangkeng-ditu-1796716736266_169.png?w=720&q=90",
       "url": "https://news.detik.com/berita/d-8788625/tpa-burangkeng-bekasi-ditutup-imbas-sampah-longsor-truk-antre-panjang"
-    },
-    {
-      "id": "n-de6c1b42eb",
-      "title": "BPBD: 20 desa di Bener Meriah, Aceh, terisolir akibat banjir bandang",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "Antara",
-      "publishedAt": "2026-12-08T07:39:48Z",
-      "location": "Aceh",
-      "summary": "Badan Penanggulangan Bencana Daerah (BPBD) Kabupaten Bener Meriah, Aceh melaporkan sebanyak 20 desa di sana terisolir ...",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/339295.jpg",
-      "url": "https://www.antaranews.com/berita/5906507/bpbd-20-desa-di-bener-meriah-aceh-terisolir-akibat-banjir-bandang"
-    },
-    {
-      "id": "n-ef7362db54",
-      "title": "20 Desa Terisolasi Dampak Banjir, Bener Meriah Tetapkan Status Tanggap Darurat",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "Detik",
-      "publishedAt": "2026-12-08T07:23:39Z",
-      "location": "Aceh",
-      "summary": "Sebanyak 20 desa di Bener Meriah, Aceh, terisolasi akibat bencana yang melanda dua hari lalu. Selain itu, 22 ruas jalan putus dan 28 ribu warga terdampak.",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/07/banjir-bandang-bener-meriah-dok-bpba-1796612218277_169.jpeg?w=720&q=90",
-      "url": "https://news.detik.com/berita/d-8788548/20-desa-terisolasi-dampak-banjir-bener-meriah-tetapkan-status-tanggap-darurat"
     },
     {
       "id": "n-9e65232e33",
@@ -540,21 +570,6 @@
       "url": "https://mongabay.co.id/2026/12/04/dampak-el-nino-pada-primata-bisa-bertahan-puluhan-tahun/"
     },
     {
-      "id": "n-ab16eca6ce",
-      "title": "Banjir Terjadi di Sejumlah Wilayah Sumut, Ribuan Rumah Terdampak",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "Detik",
-      "publishedAt": "2026-12-03T10:51:54Z",
-      "location": "Sumatera Utara",
-      "summary": "BNPB mencatat banjir terjadi di sejumlah wilayah Sumatera Utara (Sumut) akibat curah hujan tinggi. BNPB menyebut ada ribuan rumah yang terdampak banjir.",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/tangkapan-layar-youtube-bnpb-1796295052581.png?w=720&q=90",
-      "url": "https://news.detik.com/berita/d-8781963/banjir-terjadi-di-sejumlah-wilayah-sumut-ribuan-rumah-terdampak"
-    },
-    {
       "id": "n-a636fa2d35",
       "title": "Menanti Hukuman Berat Pemain Lama Perburuan Gading Gajah Sumatera",
       "topic": "satwa",
@@ -568,21 +583,6 @@
       "summary": "Fadly, berambut cepak, hampir semua memutih. Selasa (13/10/26), dia memakai kaos tahanan biru berkerah. Warna hampir senada dengan celana sebatas mata kaki yang agak gembrong. Hari itu, Fadly menjalani sidang agenda mendengarkan keterangan saksi antar belasan terdakwa lainnya di Pengadilan Negeri…",
       "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2026/12/03092041/Para-terdakwa-sindikat-perdagangan-gading-gajah-Sumatera-menunggu-persidangan-di-PN-Pelalawan.-Foto-Koalisi-768x512.jpeg",
       "url": "https://mongabay.co.id/2026/12/03/menanti-hukuman-berat-pemain-lama-perburuan-gading-gajah-sumatera/"
-    },
-    {
-      "id": "n-a1087af454",
-      "title": "Pramono dorong Pramuka aktif jaga Jakarta dan bantu hadapi banjir",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "Antara",
-      "publishedAt": "2026-12-02T14:22:23Z",
-      "location": "DKI Jakarta",
-      "summary": "Gubernur DKI Jakarta, Pramono Anung Wibowo mendorong Pramuka DKI Jakarta aktif dalam gerakan Jaga Jakarta, ...",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/02/WhatsApp-Image-2026-12-02-at-21.08.33.jpeg",
-      "url": "https://www.antaranews.com/berita/5894799/pramono-dorong-pramuka-aktif-jaga-jakarta-dan-bantu-hadapi-banjir"
     },
     {
       "id": "n-515e780efa",
