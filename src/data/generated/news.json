@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T12:02:06Z",
+  "generatedAt": "2026-12-12T12:19:50Z",
   "windowDays": {
     "karhutla": 30,
     "pembalakan": 90,
@@ -225,6 +225,21 @@
       "url": "https://mongabay.co.id/2026/10/28/dana-karbon-tak-hentikan-deforestasi-kalimantan-timur/"
     },
     {
+      "id": "n-ce037a0bb1",
+      "title": "Banjir Aceh Berulang, Pemerintah Cari Solusi Permanen dari Hulu",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 1,
+      "source": "CNN Indonesia",
+      "publishedAt": "2026-12-11T18:30:21Z",
+      "location": "Aceh",
+      "summary": "Pemerintah Aceh dorong solusi permanen atasi banjir dengan identifikasi akar masalah di hulu.",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/06/banjir-bandang-di-kabupaten-bener-meriah-aceh-1796554401231_169.jpeg?w=720&q=90",
+      "url": "https://www.cnnindonesia.com/nasional/20261211202326-20-1437900/banjir-aceh-berulang-pemerintah-cari-solusi-permanen-dari-hulu"
+    },
+    {
       "id": "n-998ea935ec",
       "title": "Curah Hujan Tinggi di Hulu, Pramono Modifikasi Cuaca Jakarta",
       "topic": "banjir",
@@ -283,21 +298,6 @@
       "summary": "Banjir bandang kembali terjadi di Tanah Tapanuli, Sumatera Utara (Sumut), Sabtu (28/11/26). Hujan deras yang mengguyur kawasan hulu memicu luapan Sungai Tukka dan Badiri. Tanggul yang belum selesai diperkuat jebol di beberapa titik sekaligus, membawa lumpur dan material masuk ke pemukiman warga.…",
       "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2026/12/04180725/portal_HiIKszLSos56-768x512.jpeg",
       "url": "https://mongabay.co.id/2026/12/07/banjir-berulang-di-tanah-tapanuli/"
-    },
-    {
-      "id": "n-596f123ec4",
-      "title": "Belasan Orang Tewas akibat Longsor Tambang Emas Ilegal di Pongkor, Pembiaran Sejak Lama?",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 1,
-      "source": "Mongabay Indonesia",
-      "publishedAt": "2026-12-04T22:50:20Z",
-      "location": "Jawa Barat",
-      "summary": "Hujan deras melanda kawasan Gunung Butak, Desa Bantar Karet, Kecamatan Nanggung, Kabupaten Bogor, Jawa Barat, 23 November lalu. Akibatnya, Sungai Ciseureuh pun meluap dan merendam area tambang emas ilegal di kawasan Gunung Pongkor yang menyebabkan 26 penambang terjebak di dalamnya. Tim SAR…",
-      "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2026/12/04224225/251472-768x512.jpg",
-      "url": "https://mongabay.co.id/2026/12/04/belasan-orang-tewas-akibat-longsor-tambang-emas-ilegal-di-pongkor-pembiaran-sejak-lama/"
     },
     {
       "id": "n-84df53c454",
@@ -435,6 +435,66 @@
       "url": "https://news.detik.com/berita/d-8757665/wagub-sebut-sudah-tak-ada-karhutla-di-papua-selatan-usai-diguyur-hujan"
     },
     {
+      "id": "n-41779f4bef",
+      "title": "BPBD Ciamis segera lakukan kajian kondisi daerah longsor di Cipaku",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "Antara",
+      "publishedAt": "2026-12-12T11:52:22Z",
+      "location": "Jawa Barat",
+      "summary": "Badan Penanggulangan Bencana Daerah (BPBD) Kabupaten Ciamis, Jawa Barat segera melakukan kajian melibatkan instansi ...",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/12/IMG_20261212_174624.jpg",
+      "url": "https://www.antaranews.com/berita/5917415/bpbd-ciamis-segera-lakukan-kajian-kondisi-daerah-longsor-di-cipaku"
+    },
+    {
+      "id": "n-a9b255f80f",
+      "title": "Pemerintah Pastikan Kebutuhan Warga Terdampak Banjir Aceh Terpenuhi",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "CNN Indonesia",
+      "publishedAt": "2026-12-11T20:00:44Z",
+      "location": "Aceh",
+      "summary": "Pemerintah Aceh tangani dampak banjir dan longsor dengan kunjungan BNPB. Fokus pada pemenuhan kebutuhan warga.",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/06/banjir-bandang-di-kabupaten-bener-meriah-aceh-1796552820524_169.jpeg?w=720&q=90",
+      "url": "https://www.cnnindonesia.com/nasional/20261211210015-20-1437936/pemerintah-pastikan-kebutuhan-warga-terdampak-banjir-aceh-terpenuhi"
+    },
+    {
+      "id": "n-18fb601734",
+      "title": "1.178 Warga Parung Panjang Bogor Terdampak Banjir",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "CNN Indonesia",
+      "publishedAt": "2026-12-11T15:16:06Z",
+      "location": null,
+      "summary": "Banjir melanda Parung Panjang, Bogor, merendam 300 rumah dan berdampak pada 1.178 jiwa. Ketinggian air mencapai 70 cm, namun mulai surut.",
+      "image": "https://akcdn.detik.net.id/visual/2026/04/05/banjir-rendam-ratusan-rumah-di-cipondoh-1775368588533_169.jpeg?w=720&q=90",
+      "url": "https://www.cnnindonesia.com/nasional/20261211220202-20-1437948/1178-warga-parung-panjang-bogor-terdampak-banjir"
+    },
+    {
+      "id": "n-fbc4ad10dc",
+      "title": "Banjir Rendam Puluhan Rumah di Tigaraksa Tangerang Capai 2 Meter",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "CNN Indonesia",
+      "publishedAt": "2026-12-11T15:07:08Z",
+      "location": null,
+      "summary": "Banjir merendam 42 rumah di Kampung Kadu Agung, Tangerang, akibat luapan Sungai Cimanceuri. Warga butuh bantuan pokok dan solusi jangka panjang.",
+      "image": "https://akcdn.detik.net.id/visual/2026/04/07/banjir-rendam-tujuh-desa-di-tigaraksa-ribuan-warga-terdampak-1775517192509_169.png?w=720&q=90",
+      "url": "https://www.cnnindonesia.com/nasional/20261211215021-20-1437946/banjir-rendam-puluhan-rumah-di-tigaraksa-tangerang-capai-2-meter"
+    },
+    {
       "id": "n-6c69354f51",
       "title": "BNPB lakukan penanganan serius dampak bencana di Bener Meriah",
       "topic": "banjir",
@@ -465,21 +525,6 @@
       "url": "https://www.antaranews.com/berita/5915563/bnpb-575-penyintas-banjir-di-dompu-ntb-dalam-dampingan-petugas"
     },
     {
-      "id": "n-b67a0198e2",
-      "title": "Banjir di Bener Meriah Aceh, 15 Ribu Keluarga Terdampak",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "Detik",
-      "publishedAt": "2026-12-11T11:34:26Z",
-      "location": "Aceh",
-      "summary": "BNPB menjelaskan, kondisi terkini banjir dan tanah longsor di Benar Meriah, Aceh. BNPB menyebutkan ada 15.427 keluarga yang terdampak.",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/11/data-banjir-dan-longsor-di-bener-meriah-dok-youtube-bnpb-1796988834503_169.jpeg?w=720&q=90",
-      "url": "https://news.detik.com/berita/d-8794142/banjir-di-bener-meriah-aceh-15-ribu-keluarga-terdampak"
-    },
-    {
       "id": "n-d37b9cfd41",
       "title": "Banjir Terjang Ledeng dan Pasteur Bandung, Pemotor Nyaris Hanyut",
       "topic": "banjir",
@@ -508,51 +553,6 @@
       "summary": "Banjir merendam 450 rumah di Desa Karang Tengah, Tangerang, akibat luapan Kali Cimanceri. Warga butuh bantuan makanan dan obat-obatan.",
       "image": "https://akcdn.detik.net.id/visual/2026/12/11/450-rumah-di-pagedangan-tangerang-terendam-banjir-1796973347804_169.jpeg?w=720&q=90",
       "url": "https://www.cnnindonesia.com/nasional/20261211141437-20-1437696/450-rumah-di-pagedangan-tangerang-terendam-banjir-warga-mengungsi"
-    },
-    {
-      "id": "n-52d2bf3ee3",
-      "title": "Bertahan di Tengah Banjir Rob, Bagaimana Masa Depan Pekalongan?",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "Mongabay Indonesia",
-      "publishedAt": "2026-12-10T05:59:33Z",
-      "location": "Jawa Tengah",
-      "summary": "Sejak kecil, Keysha sudah akrab dengan banjir rob. Perempuan asal Kota Pekalongan, Jawa Tengah, ini menyaksikan bagaimana lingkungan tempat tinggalnya perlahan berubah. Rumah-rumah terendam, akses jalan terganggu, dan sebagian warga terpaksa pindah. Bahkan, setelah berpindah tempat tinggal, Keysha…",
-      "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2026/11/27050529/13.-Sungai-Bremi-768x512.jpg",
-      "url": "https://mongabay.co.id/podcast/2026/12/bertahan-di-tengah-banjir-rob-bagaimana-masa-depan-pekalongan/"
-    },
-    {
-      "id": "n-6cb07e0c15",
-      "title": "Bupati Satria Instruksikan Normalisasi Drainase Manual untuk Antisipasi Banjir Semarapura",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "Tempo",
-      "publishedAt": "2026-12-10T03:38:28Z",
-      "location": null,
-      "summary": "Bupati Klungkung I Made Satria menginstruksikan normalisasi drainase secara manual untuk mencegah banjir susulan di Kota Semarapura.",
-      "image": "https://statik.tempo.co/data/2026/12/09/id_1496926/1496926_720.jpg",
-      "url": "https://nasional.tempo.co/read/2125343/bupati-satria-instruksikan-normalisasi-drainase-manual-untuk-antisipasi-banjir-semarapura"
-    },
-    {
-      "id": "n-afa8f61a7d",
-      "title": "Banjir dan Longsor Terjang Aceh Tengah, 12 Desa Terisolir",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "CNN Indonesia",
-      "publishedAt": "2026-12-09T11:38:10Z",
-      "location": "Aceh",
-      "summary": "Sebanyak 12 desa di Aceh Tengah terisolir akibat banjir dan longsor. Status tanggap darurat ditetapkan hingga 21 Desember untuk penanganan bencana.",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/06/banjir-bandang-di-kabupaten-bener-meriah-aceh-1796554401171_169.jpeg?w=720&q=90",
-      "url": "https://www.cnnindonesia.com/nasional/20261209125020-20-1436708/banjir-dan-longsor-terjang-aceh-tengah-12-desa-terisolir"
     },
     {
       "id": "n-fa25f47c46",
