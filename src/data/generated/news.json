@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T12:19:50Z",
+  "generatedAt": "2026-12-13T10:00:23Z",
   "windowDays": {
     "karhutla": 30,
     "pembalakan": 90,
@@ -435,6 +435,21 @@
       "url": "https://news.detik.com/berita/d-8757665/wagub-sebut-sudah-tak-ada-karhutla-di-papua-selatan-usai-diguyur-hujan"
     },
     {
+      "id": "n-0b794e8d63",
+      "title": "Banjir 1,5 Meter di Parung Panjang Bogor, Warga Terjebak Dievakuasi",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "Detik",
+      "publishedAt": "2026-12-13T09:43:03Z",
+      "location": null,
+      "summary": "Hujan deras dan luapan sungai mengakibatkan banjir di sejumlah desa dan perumahan di Parung Panjang, Bogor. Ketinggian banjir mencapai 1,5 meter.",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/banjir-di-parung-panjang-bogor-dok-ist-1797154465096_169.jpeg?w=720&q=90",
+      "url": "https://news.detik.com/berita/d-8796336/banjir-1-5-meter-di-parung-panjang-bogor-warga-terjebak-dievakuasi"
+    },
+    {
       "id": "n-41779f4bef",
       "title": "BPBD Ciamis segera lakukan kajian kondisi daerah longsor di Cipaku",
       "topic": "banjir",
@@ -538,21 +553,6 @@
       "summary": "Banjir sempat melanda akibat hujan lebat disertai angin kencang di Kota Bandung, Jawa Barat. Salah satu titiknya di Jalan Setiabudi, kawasan Terminal Ledeng.",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/11/pemotor-nyaris-hanyut-saat-banjir-di-kawasan-ledeng-bandung-1796978559521_169.png?w=720&q=90",
       "url": "https://news.detik.com/berita/d-8794061/banjir-terjang-ledeng-dan-pasteur-bandung-pemotor-nyaris-hanyut"
-    },
-    {
-      "id": "n-2430e57a85",
-      "title": "450 Rumah di Pagedangan Tangerang Terendam Banjir, Warga Mengungsi",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "CNN Indonesia",
-      "publishedAt": "2026-12-11T07:28:55Z",
-      "location": null,
-      "summary": "Banjir merendam 450 rumah di Desa Karang Tengah, Tangerang, akibat luapan Kali Cimanceri. Warga butuh bantuan makanan dan obat-obatan.",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/11/450-rumah-di-pagedangan-tangerang-terendam-banjir-1796973347804_169.jpeg?w=720&q=90",
-      "url": "https://www.cnnindonesia.com/nasional/20261211141437-20-1437696/450-rumah-di-pagedangan-tangerang-terendam-banjir-warga-mengungsi"
     },
     {
       "id": "n-fa25f47c46",
