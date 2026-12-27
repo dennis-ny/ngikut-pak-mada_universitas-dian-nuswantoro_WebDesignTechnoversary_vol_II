@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T02:58:40Z",
+  "generatedAt": "2026-12-27T02:33:56Z",
   "windowDays": {
     "karhutla": 7,
     "pembalakan": 90,
@@ -8,27 +8,12 @@
     "satwa": 30
   },
   "counts": {
-    "Karhutla & Asap": 10,
+    "Karhutla & Asap": 9,
     "Pembalakan Liar": 3,
     "Banjir & Longsor": 12,
     "Satwa Terdampak": 8
   },
   "items": [
-    {
-      "id": "n-9cbf0df521",
-      "title": "Pesan Kabaharkam di HUT ke-81 Meranti: Jaga Lahan Gambut Tetap Basah",
-      "topic": "karhutla",
-      "category": "Karhutla & Asap",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 3,
-      "source": "Detik",
-      "publishedAt": "2026-12-19T11:09:40Z",
-      "location": null,
-      "summary": "Kabaharkam Polri, Komjen Herry Heryawan, serukan perlindungan ekosistem gambut untuk mencegah karhutla.",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/kabaharkam-polri-serukan-perlindungan-ekosistem-gambut-untuk-mencegah-karhutla-mei-ameliadetikcom-1797678473001_169.jpeg?w=720&q=90",
-      "url": "https://news.detik.com/berita/d-8805281/pesan-kabaharkam-di-hut-ke-81-meranti-jaga-lahan-gambut-tetap-basah"
-    },
     {
       "id": "n-03c59f486b",
       "title": "Jalan Terjal Muhajir Menjaga Orangutan Sumatera di Hutan Jantho",
@@ -88,6 +73,21 @@
       "summary": "Duit karbon mengalir di Kalimantan Timur, tetapi tak mampu melindungi hutan provinsi itu. Deforestasi dan degradasi hutan terus terjadi di tengah guyuran uang Forest Carbon Partnership Facility–Carbon Fund (FCPF-CF). Data Yayasan Auriga Nusantara menunjukkan, sepanjang 10 tahun terakhir…",
       "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2026/10/22223136/Foto-13-768x512.jpeg",
       "url": "https://mongabay.co.id/2026/10/28/dana-karbon-tak-hentikan-deforestasi-kalimantan-timur/"
+    },
+    {
+      "id": "n-415a47d94a",
+      "title": "Kejadian Karhutla yang Terus Berulang, Bagaimana Negara Bertanggung Jawab?",
+      "topic": "karhutla",
+      "category": "Karhutla & Asap",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 1,
+      "source": "Mongabay Indonesia",
+      "publishedAt": "2026-12-27T01:00:53Z",
+      "location": null,
+      "summary": "Yuk, ikuti WhatsApp Channel Mongabay Indonesia dan dapatkan artikel terbaru setiap harinya. Kebakaran hutan dan lahan (karhutla) kembali menjadi ancaman serius di tahun 2026. Fenomena El Niño meningkatkan resiko kebakaran serta kekeringan di berbagai wilayah. Badan Meteorologi, Klimatologi, dan…",
+      "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2026/08/22133501/Kebakaran-hutan-dan-lahan-karhutla-Foto-milik-Greenpeace-Indonesia-768x512.jpeg",
+      "url": "https://mongabay.co.id/2026/12/27/kejadian-karhutla-yang-terus-berulang-bagaimana-negara-bertanggung-jawab/"
     },
     {
       "id": "n-3941a396f5",
@@ -180,21 +180,6 @@
       "url": "https://mongabay.co.id/2026/12/21/bagaimana-peluang-dana-loss-and-damage-untuk-kebakaran-hutan-dan-lahan/"
     },
     {
-      "id": "n-e8b171b9e1",
-      "title": "Baharkam Polri Siapkan 900 Motor untuk Bhabin, Fokus Penanganan Karhutla",
-      "topic": "karhutla",
-      "category": "Karhutla & Asap",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 1,
-      "source": "Detik",
-      "publishedAt": "2026-12-19T10:32:00Z",
-      "location": null,
-      "summary": "Polri siapkan 900 sepeda motor untuk Bhabinkamtibmas guna memperkuat mobilitas dalam pencegahan kebakaran hutan dan lahan di seluruh Indonesia.",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/polri-siapkan-900-sepeda-motor-untuk-bhabinkamtibmas-mei-ameliadetikcom-1797676283564_169.jpeg?w=720&q=90",
-      "url": "https://news.detik.com/berita/d-8805241/baharkam-polri-siapkan-900-motor-untuk-bhabin-fokus-penanganan-karhutla"
-    },
-    {
       "id": "n-f864c1efb0",
       "title": "Pimpinan DPR Terima Warga Banten, Serap Aduan soal Badak Jawa dan Tambang",
       "topic": "satwa",
@@ -255,34 +240,34 @@
       "url": "https://www.antaranews.com/berita/5884459/komite-mitigasi-gajah-tnwk-minta-kontraktor-perbaiki-tanggul-longsor"
     },
     {
-      "id": "n-cf32f9fb89",
-      "title": "Longsor Pandan View, Puluhan Kendaraan Tertimbun Belum Bisa Dievakuasi",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "Detik",
-      "publishedAt": "2026-12-26T00:39:25Z",
-      "location": "Sumatera Barat",
-      "summary": "Longsor di Pandan View, Sumbar, memutus aliran listrik dan menimbun 25 kendaraan. BPBD masih menunggu alat berat dan stabilitas tanah untuk evakuasi.",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/26/bencana-tanah-longsor-menerjang-kawasan-mandeh-pesisir-selatan-sumatera-barat-sumbar-tepatnya-di-penginapan-pandan-wiew-pada-j-1798245553468_169.jpeg?w=720&q=90",
-      "url": "https://news.detik.com/berita/d-8814117/longsor-pandan-view-puluhan-kendaraan-tertimbun-belum-bisa-dievakuasi"
-    },
-    {
-      "id": "n-90fd66e074",
-      "title": "Pandan View Mandeh Sumbar Longsor, 25 Kendaraan Tertimbun",
+      "id": "n-2878f31e59",
+      "title": "Detik-detik Longsor di Wisata Pandan View Mandeh Sumbar",
       "topic": "banjir",
       "category": "Banjir & Longsor",
       "topicSecondary": null,
       "secondaryCategory": null,
       "ecoLink": 0,
       "source": "CNN Indonesia",
-      "publishedAt": "2026-12-26T00:10:47Z",
+      "publishedAt": "2026-12-26T08:55:57Z",
       "location": "Sumatera Barat",
-      "summary": "Longsor terjadi di kawasan wisata Pandan View di Mandeh, Kencamatan Koto XI Tarusan, Kabupaten Pesisir Selatan, Sumatra Barat, Jumat (25/12).",
-      "image": "https://akcdn.detik.net.id/visual/2026/01/24/ilustrasi-tanah-longsor-1769227133764_169.jpeg?w=720&q=90",
-      "url": "https://www.cnnindonesia.com/nasional/20261226070559-20-1443026/pandan-view-mandeh-sumbar-longsor-25-kendaraan-tertimbun"
+      "summary": "Longsor terjadi di kawasan wisata Pandan View, Mandeh, Kecamatan Koto XI Tarusan, Kabupaten Pesisir Selatan, Sumatera Barat, Jumat (25/12).",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/26/thumbnail-video-1798274899698_169.jpeg?w=720&q=90",
+      "url": "https://www.cnnindonesia.com/nasional/20261226154526-24-1443138/detik-detik-longsor-di-wisata-pandan-view-mandeh-sumbar"
+    },
+    {
+      "id": "n-9b4e58f96c",
+      "title": "Puluhan Kendaraan Tertimbun Longsor di Pandan View Mulai Dievakuasi",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "Detik",
+      "publishedAt": "2026-12-26T03:50:43Z",
+      "location": "Sumatera Barat",
+      "summary": "Puluhan kendaraan yang tertimbun longsor di kawasan wisata Pandan View, kawasan Mandeh, Pesisir Selatan, Sumatera Barat, mulai dievakuasi.",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/26/kendaraan-terseret-tertimbun-longsor-di-pandan-view-kawasan-mandeh-pesisir-selatan-sumbar-istimewa-1798254772086_169.jpeg?w=720&q=90",
+      "url": "https://news.detik.com/berita/d-8814253/puluhan-kendaraan-tertimbun-longsor-di-pandan-view-mulai-dievakuasi"
     },
     {
       "id": "n-9848408deb",
