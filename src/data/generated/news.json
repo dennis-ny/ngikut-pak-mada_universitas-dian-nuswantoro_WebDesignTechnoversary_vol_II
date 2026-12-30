@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T04:40:05Z",
+  "generatedAt": "2026-12-30T03:32:33Z",
   "windowDays": {
     "karhutla": 7,
     "pembalakan": 90,
     "banjir": 7,
-    "satwa": 7
+    "satwa": 30
   },
   "counts": {
-    "Karhutla & Asap": 8,
+    "Karhutla & Asap": 7,
     "Pembalakan Liar": 3,
     "Banjir & Longsor": 12,
-    "Satwa Terdampak": 3
+    "Satwa Terdampak": 7
   },
   "items": [
     {
@@ -180,6 +180,21 @@
       "url": "https://mongabay.co.id/2026/12/23/empat-tim-penanganan-konflik-satwa-terluka-gara-gara-bongkar-pagar-kawat-listrik/"
     },
     {
+      "id": "n-f864c1efb0",
+      "title": "Pimpinan DPR Terima Warga Banten, Serap Aduan soal Badak Jawa dan Tambang",
+      "topic": "satwa",
+      "category": "Satwa Terdampak",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 1,
+      "source": "Detik",
+      "publishedAt": "2026-12-15T09:24:53Z",
+      "location": "Banten",
+      "summary": "Pimpinan DPR audiensi dengan perwakilan warga Banten terkait wacana relokasi badak Jawa dan dampak pertambangan di Ujung Kulon. Aspirasi masyarakat didengar.",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/15/pimpinan-dpr-terima-warga-banten-1797326645072_169.jpeg?w=720&q=90",
+      "url": "https://news.detik.com/berita/d-8799352/pimpinan-dpr-terima-warga-banten-serap-aduan-soal-badak-jawa-dan-tambang"
+    },
+    {
       "id": "n-f8e9a8c229",
       "title": "Kemenko Pangan ingatkan produk kopi harus bebas deforestasi Uni Eropa",
       "topic": "pembalakan",
@@ -193,6 +208,51 @@
       "summary": "Kementerian Koordinator Bidang Pangan mengingatkan persyaratan produk bebas deforestasi yang diberlakukan Uni Eropa ...",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/08/1001806755.jpg",
       "url": "https://www.antaranews.com/berita/5906399/kemenko-pangan-ingatkan-produk-kopi-harus-bebas-deforestasi-uni-eropa"
+    },
+    {
+      "id": "n-d2665c1918",
+      "title": "Tangani Banjir Pati & Kudus, Kementerian PU Fokus Perbaiki Tanggul Jebol",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "Detik",
+      "publishedAt": "2026-12-29T14:15:45Z",
+      "location": null,
+      "summary": "Kementerian PU tangani banjir di Pati dan Kudus dengan perbaikan tanggul dan pembersihan sampah. Upaya cepat untuk lindungi masyarakat dan infrastruktur.",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/29/tangani-banjir-pati-kudus-kementerian-pu-fokus-perbaiki-tanggul-jebol-1798553596413_169.jpeg?w=720&q=90",
+      "url": "https://news.detik.com/berita/d-8819110/tangani-banjir-pati-kudus-kementerian-pu-fokus-perbaiki-tanggul-jebol"
+    },
+    {
+      "id": "n-d98f9c8b2f",
+      "title": "Andre Rosiade Kirimkan 1.000 Paket Sembako untuk Korban Banjir di Silaut Pessel",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "Detik",
+      "publishedAt": "2026-12-29T09:05:48Z",
+      "location": "Sumatera Barat",
+      "summary": "Andre Rosiade mengirimkan 1.000 paket sembako untuk masyarakat terdampak bencana di Kecamatan Silaut, Pesisir Selatan, Sumbar.",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/29/tim-andre-rosiade-membagikan-1000-paket-sembako-untuk-warga-di-10-nagari-di-kecamatan-silaut-kabupaten-pesisir-selatan-pessel-1798534949714_169.jpeg?w=720&q=90",
+      "url": "https://news.detik.com/berita/d-8818601/andre-rosiade-kirimkan-1-000-paket-sembako-untuk-korban-banjir-di-silaut-pessel"
+    },
+    {
+      "id": "n-2b398d8641",
+      "title": "FOTO: Hujan Lebat Mengintai, Paket Logistik Banjir Disebar di DKI",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "CNN Indonesia",
+      "publishedAt": "2026-12-29T08:47:25Z",
+      "location": null,
+      "summary": "BPBD DKI menyiapkan 6.300 paket logistik pangan dan nonpangan untuk 14 kelurahan rawan banjir guna mengantisipasi potensi hujan lebat hingga awal 2027.",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/29/hujan-lebat-mengintai-ribuan-paket-banjir-mulai-disebar-1798532873852_169.jpeg?w=720&q=90",
+      "url": "https://www.cnnindonesia.com/nasional/20261229153002-22-1444088/foto-hujan-lebat-mengintai-paket-logistik-banjir-disebar-di-dki"
     },
     {
       "id": "n-25390e6d9c",
@@ -345,64 +405,49 @@
       "url": "https://news.detik.com/berita/d-8815976/sejumlah-wilayah-di-surabaya-banjir-malam-ini-tinggi-air-40-cm"
     },
     {
-      "id": "n-0db2798d0d",
-      "title": "Diguyur Hujan Lebat, 5 Wilayah di Singkawang Barat Kalbar Terendam Banjir",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "Detik",
-      "publishedAt": "2026-12-27T12:40:12Z",
-      "location": "Kalimantan Barat",
-      "summary": "Lima titik di Singkawang Barat terendam banjir usai diguyur hujan deras. Banjir menggenangi sejumlah kawasan permukiman hingga pusat aktivitas masyarakat.",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/banjir-yang-terjadi-di-singkawang-barat-minggu-antaraho-rudi-1798375183877_169.jpeg?w=720&q=90",
-      "url": "https://news.detik.com/berita/d-8815895/diguyur-hujan-lebat-5-wilayah-di-singkawang-barat-kalbar-terendam-banjir"
-    },
-    {
-      "id": "n-bd6e93f0c3",
-      "title": "Banjir yang Pernah Rusak Ribuan Karya Seni Berharga di Italia",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "Detik",
-      "publishedAt": "2026-12-27T09:57:21Z",
-      "location": null,
-      "summary": "Italia selama ini dikenal karena koleksi karya-karya seni yang begitu legendaris. Namun, pada 1966 ada bencana banjir yang merusak ribuan karya seni itu.",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/banjir-kota-florence-1798329333388_169.jpeg?w=720&q=90",
-      "url": "https://news.detik.com/berita/d-8815462/banjir-yang-pernah-rusak-ribuan-karya-seni-berharga-di-italia"
-    },
-    {
-      "id": "n-b3ce72712c",
-      "title": "Jalan Sungai Penuh-Pesisir Selatan KM 34 penghubung Jambi-Sumbar-Bengkulu putus akibat longsor",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "Antara",
-      "publishedAt": "2026-12-27T09:41:42Z",
-      "location": "Bengkulu & Sumatera Barat",
-      "summary": "Foto udara jalan putus yang tertimbun material lonsor di Jalan Sungai Penuh-Pesisir Selatan KM 34 di kawasan Taman ...",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/27/Jalan-putus-akibat-longsor-di-Sungai-Penuh-271226-ws-6.jpg",
-      "url": "https://www.antaranews.com/foto/5938823/jalan-sungai-penuh-pesisir-selatan-km-34-penghubung-jambi-sumbar-bengkulu-putus-akibat-longsor"
-    },
-    {
-      "id": "n-8280775678",
-      "title": "FOTO: Dari Altar hingga Diorama Karhutla, Gereja Bersiap Sambut Natal",
-      "topic": "karhutla",
-      "category": "Karhutla & Asap",
+      "id": "n-f32090fb74",
+      "title": "Kemenhut Repons Pelaku Aniaya Petugas Penggiring Gajah Jambi Ditangkap",
+      "topic": "satwa",
+      "category": "Satwa Terdampak",
       "topicSecondary": null,
       "secondaryCategory": null,
       "ecoLink": 0,
       "source": "CNN Indonesia",
-      "publishedAt": "2026-12-22T09:54:42Z",
+      "publishedAt": "2026-12-16T18:00:38Z",
+      "location": "Jambi",
+      "summary": "Kemenhut merespons penahanan DA yang diduga menganiaya petugas penanganan konflik manusia dan gajah di Jambi.",
+      "image": "https://akcdn.detik.net.id/visual/2026/09/18/habitat-gajah-terancam-kebakaran-hutan-di-padang-sugihan-1789694769590_169.jpeg?w=720&q=90",
+      "url": "https://www.cnnindonesia.com/nasional/20261216195458-12-1439735/kemenhut-repons-pelaku-aniaya-petugas-penggiring-gajah-jambi-ditangkap"
+    },
+    {
+      "id": "n-fa25f47c46",
+      "title": "Dampak El Niño Pada Primata Bisa Bertahan Puluhan Tahun",
+      "topic": "satwa",
+      "category": "Satwa Terdampak",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "Mongabay Indonesia",
+      "publishedAt": "2026-12-04T03:25:48Z",
       "location": null,
-      "summary": "Gereja di berbagai daerah mempercantik diri menyambut Hari Raya Natal 2026.",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/22/dari-dekorasi-hingga-diorama-karhutla-gereja-bersiap-sambut-natal-1797930295985_169.jpeg?w=720&q=90",
-      "url": "https://www.cnnindonesia.com/nasional/20261222160852-22-1441929/foto-dari-altar-hingga-diorama-karhutla-gereja-bersiap-sambut-natal"
+      "summary": "Di tengah upaya penyelamatan orangutan terancam punah dan satwa liar lainnya dari kebakaran yang dipicu El Niño di Indonesia, sebuah kajian terbaru yang diterbitkan dalam jurnal Oryx menyoroti kekhawatiran terhadap dampak jangka pendek maupun panjang peristiwa iklim tersebut bagi primata di Asia…",
+      "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2026/12/04031623/Image_1_Gibbon_Tanjung-Puting-2012_E-J-Barrow-1800x1012-1-768x512.jpg",
+      "url": "https://mongabay.co.id/2026/12/04/dampak-el-nino-pada-primata-bisa-bertahan-puluhan-tahun/"
+    },
+    {
+      "id": "n-a636fa2d35",
+      "title": "Menanti Hukuman Berat Pemain Lama Perburuan Gading Gajah Sumatera",
+      "topic": "satwa",
+      "category": "Satwa Terdampak",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "Mongabay Indonesia",
+      "publishedAt": "2026-12-03T09:29:27Z",
+      "location": null,
+      "summary": "Fadly, berambut cepak, hampir semua memutih. Selasa (13/10/26), dia memakai kaos tahanan biru berkerah. Warna hampir senada dengan celana sebatas mata kaki yang agak gembrong. Hari itu, Fadly menjalani sidang agenda mendengarkan keterangan saksi antar belasan terdakwa lainnya di Pengadilan Negeri…",
+      "image": "https://indomgb.s3.amazonaws.com/wp-content/uploads/2026/12/03092041/Para-terdakwa-sindikat-perdagangan-gading-gajah-Sumatera-menunggu-persidangan-di-PN-Pelalawan.-Foto-Koalisi-768x512.jpeg",
+      "url": "https://mongabay.co.id/2026/12/03/menanti-hukuman-berat-pemain-lama-perburuan-gading-gajah-sumatera/"
     }
   ]
 }
