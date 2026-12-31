@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T03:32:33Z",
+  "generatedAt": "2026-12-31T03:43:08Z",
   "windowDays": {
     "karhutla": 7,
     "pembalakan": 90,
@@ -8,7 +8,7 @@
     "satwa": 30
   },
   "counts": {
-    "Karhutla & Asap": 7,
+    "Karhutla & Asap": 6,
     "Pembalakan Liar": 3,
     "Banjir & Longsor": 12,
     "Satwa Terdampak": 7
@@ -150,21 +150,6 @@
       "url": "https://www.cnnindonesia.com/nasional/20261224112415-20-1442597/orang-utan-novita-korban-karhutla-mati-usai-3-bulan-berjuang-pulih"
     },
     {
-      "id": "n-993703d0a0",
-      "title": "Pendakian Gunung Argopuro Kembali Dibuka 26 Desember",
-      "topic": "karhutla",
-      "category": "Karhutla & Asap",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 1,
-      "source": "CNN Indonesia",
-      "publishedAt": "2026-12-23T12:06:34Z",
-      "location": null,
-      "summary": "Pendakian Gunung Argopuro kembali dibuka pada 26 Desember mendatang. Kawasan ini sebelumnya ditutup karena kebakaran hutan dan lahan.",
-      "image": "https://akcdn.detik.net.id/visual/2019/08/18/b14538a3-afd1-43da-91e9-490053913360_169.jpeg?w=720&q=90",
-      "url": "https://www.cnnindonesia.com/nasional/20261223174441-20-1442432/pendakian-gunung-argopuro-kembali-dibuka-26-desember"
-    },
-    {
       "id": "n-66a539262c",
       "title": "Empat Tim Penanganan Konflik Satwa Terluka Gara-gara Bongkar Pagar Kawat Listrik",
       "topic": "satwa",
@@ -208,6 +193,66 @@
       "summary": "Kementerian Koordinator Bidang Pangan mengingatkan persyaratan produk bebas deforestasi yang diberlakukan Uni Eropa ...",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/08/1001806755.jpg",
       "url": "https://www.antaranews.com/berita/5906399/kemenko-pangan-ingatkan-produk-kopi-harus-bebas-deforestasi-uni-eropa"
+    },
+    {
+      "id": "n-b12010e6e5",
+      "title": "PU kaji kanal 16 km guna lindungi 32 desa dari banjir di Subulussalam",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "Antara",
+      "publishedAt": "2026-12-31T02:08:02Z",
+      "location": null,
+      "summary": "Kementerian Pekerjaan Umum (Kemen PU) mengkaji rencana pembangunan Kanal Oboh sepanjang 16 kilometer (km) di Kota ...",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/31/1000252646.jpg",
+      "url": "https://www.antaranews.com/berita/5943827/pu-kaji-kanal-16-km-guna-lindungi-32-desa-dari-banjir-di-subulussalam"
+    },
+    {
+      "id": "n-c5e8d7f7a1",
+      "title": "Jalan Nasional Singaraja-Denpasar Terputus Akibat Longsor",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "CNN Indonesia",
+      "publishedAt": "2026-12-30T13:30:28Z",
+      "location": "Bali",
+      "summary": "Longsor di Buleleng, Bali, memutus akses jalan Singaraja-Denpasar. Longsor sepanjang 30 meter dan tinggi sekitar 25 meter.",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/30/longsor-tutup-jalan-nasional-singaraja-denpasar-di-buleleng-60-kk-sempat-terisolasi-1798634767666_169.jpeg?w=720&q=90",
+      "url": "https://www.cnnindonesia.com/nasional/20261230194048-20-1444631/jalan-nasional-singaraja-denpasar-terputus-akibat-longsor"
+    },
+    {
+      "id": "n-13ef74e11d",
+      "title": "Longsor Terjang Kafe di Telaga Menjer Wonosobo, 9 Wisatawan Jakarta Terluka",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "Detik",
+      "publishedAt": "2026-12-30T13:27:01Z",
+      "location": "DKI Jakarta",
+      "summary": "Longsor menerjang kafe di Telaga Menjer, Wonosobo, melukai sembilan wisatawan asal Jakarta. Korban dirawat di puskesmas dan RSUD Setjonegoro.",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/30/dampak-longsor-yang-terjadi-di-telaga-menjer-garung-kabupaten-wonosobo-rabu-30122026-1798632292350_169.jpeg?w=720&q=90",
+      "url": "https://news.detik.com/berita/d-8820644/longsor-terjang-kafe-di-telaga-menjer-wonosobo-9-wisatawan-jakarta-terluka"
+    },
+    {
+      "id": "n-723dc74154",
+      "title": "FOTO: 29 Desa di Batang Hari Jambi Terdampak Banjir Luapan Sungai",
+      "topic": "banjir",
+      "category": "Banjir & Longsor",
+      "topicSecondary": null,
+      "secondaryCategory": null,
+      "ecoLink": 0,
+      "source": "CNN Indonesia",
+      "publishedAt": "2026-12-30T07:16:59Z",
+      "location": "Jambi",
+      "summary": "Banjir akibat luapan Sungai Batanghari dan Batang Tembesi merendam 29 desa dan kelurahan di tujuh kecamatan di Kabupaten Batang Hari, Jambi.",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/30/banjir-di-batang-hari-jambi-1798603634534_169.jpeg?w=720&q=90",
+      "url": "https://www.cnnindonesia.com/nasional/20261230131947-22-1444417/foto-29-desa-di-batang-hari-jambi-terdampak-banjir-luapan-sungai"
     },
     {
       "id": "n-d2665c1918",
@@ -343,66 +388,6 @@
       "summary": "Sebagian titik di Kota Surabaya terendam banjir pada Minggu (27/12) malam. Sejumlah perjalanan kereta dan aktivitas warga terganggu.",
       "image": "https://akcdn.detik.net.id/visual/2020/01/01/a0bc224e-f39f-40d6-9851-1222af80eb84_169.jpeg?w=720&q=90",
       "url": "https://www.cnnindonesia.com/nasional/20261228075520-20-1443480/banjir-kepung-surabaya-minggu-malam"
-    },
-    {
-      "id": "n-f0c36d61d3",
-      "title": "Ketika kawasan rawan banjir menyusut",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "Antara",
-      "publishedAt": "2026-12-27T23:57:41Z",
-      "location": null,
-      "summary": "Hujan adalah bagian dari siklus alam yang tidak mungkin dihentikan. Namun, genangan yang berulang di kawasan perkotaan ...",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/28/sidak-rumah-pompa-perak2.jpg",
-      "url": "https://www.antaranews.com/berita/5939219/ketika-kawasan-rawan-banjir-menyusut"
-    },
-    {
-      "id": "n-6e81b528a9",
-      "title": "Longsor di Mamuju Sulbar, Akses Jalan Terputus",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "CNN Indonesia",
-      "publishedAt": "2026-12-27T18:00:07Z",
-      "location": "Sulawesi Barat",
-      "summary": "Hujan deras disertai angin kencang memicu tanah longsor di Desa Tapandullu, Kecamatan Simboro dan Kepulauan, Kabupaten Mamuju, Sulawesi Barat.",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/19/jalan-antar-provinsi-tertimbun-material-longsor-1797667156983_169.jpeg?w=720&q=90",
-      "url": "https://www.cnnindonesia.com/nasional/20261227203202-20-1443433/longsor-di-mamuju-sulbar-akses-jalan-terputus"
-    },
-    {
-      "id": "n-253debe359",
-      "title": "Jalan Penghubung Jambi-Sumbar Lumpuh Akibat Longsor dan Pohon Tumbang",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "Detik",
-      "publishedAt": "2026-12-27T17:09:57Z",
-      "location": "Sumatera Barat & Jambi",
-      "summary": "Jalan Sungai Penuh-Tapan lumpuh akibat longsor dan pohon tumbang. Petugas masih melakukan pembersihan.",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/petugas-saat-melakukan-pembersihan-material-longsor-jalan-sungai-penuh-tapan-batas-jambi-sumbar-1798372592236_169.jpeg?w=720&q=90",
-      "url": "https://news.detik.com/berita/d-8816095/jalan-penghubung-jambi-sumbar-lumpuh-akibat-longsor-dan-pohon-tumbang"
-    },
-    {
-      "id": "n-8a00acfa98",
-      "title": "Sejumlah Wilayah di Surabaya Banjir Malam Ini, Tinggi Air 40 Cm",
-      "topic": "banjir",
-      "category": "Banjir & Longsor",
-      "topicSecondary": null,
-      "secondaryCategory": null,
-      "ecoLink": 0,
-      "source": "Detik",
-      "publishedAt": "2026-12-27T13:40:08Z",
-      "location": null,
-      "summary": "Hujan deras disertai angin kencang mengguyur Surabaya, menyebabkan banjir di beberapa wilayah. Genangan air mencapai 40 cm di Tenggilis dan 20 cm di Jemursari.",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/sejumlah-daerah-tergenang-gegara-curah-hujan-tinggi-di-surabaya-1798373042990_169.jpeg?w=720&q=90",
-      "url": "https://news.detik.com/berita/d-8815976/sejumlah-wilayah-di-surabaya-banjir-malam-ini-tinggi-air-40-cm"
     },
     {
       "id": "n-f32090fb74",
